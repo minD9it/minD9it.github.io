@@ -20,8 +20,8 @@ I am a researcher who worked at Korea Electronics Technical Institute. My resear
     In this paper, we propose a method for estimating lithium primary battery capacity in embedded device systems. The proposed technology is a method of predicting remaining power using the voltage characteristics of lithium primary batteries and profile-based operation modes. In order to apply the proposed remaining capacity prediction structure to embedded systems, the parameters using LUT are designed to be lightweight. As a result, it was confirmed that the accuracy of estimating the remaining primary battery capacity of the proposed module was with 10%.
   </p>
 </details>   
-<p/>
-<p/>
+<p></p>
+<p></p>
 
 **SoC Estimation of Lithium Thionyl Chloride Battery Using Voltage Recovery Time**  
 **Minji Kang**, Seongseop Kim, Seungwoo Lee  
@@ -36,8 +36,8 @@ I am a researcher who worked at Korea Electronics Technical Institute. My resear
     This paper presents an analysis of the discharge characteristics of EDLC-based primary battery in accordance with the operating characteristics of IoT devices. To extract discharge characteristics, we analyzed the difference between an EDLC-based primary battery and a primary battery not using EDLC after the experiment. The current consumption pattern of the IoT device used in the experiment has a structure that includes IDLE, Processing, and communication transmission/reception, and we comparatively analyzed the voltage change at this time. As a result, it shows that the voltage recovery time of the EDLC-based primary battery is up to 15 times greater than the regular one, but the average of the maximum voltage regulation is about 11 times less.
   </p>
 </details>
-<p/>
-<p/>
+<p></p>
+<p></p>
 
 **Battery Lifetime Estimation System for IoT Devices using Voltage Measurement**  
 Seongseop Kim, **Minji Kang**, Youngmin Kwon, Seungwoo Lee  
@@ -48,8 +48,8 @@ Seongseop Kim, **Minji Kang**, Youngmin Kwon, Seungwoo Lee
     Primary battery has been widely used in many industry, because of its advantage in high capacity and low self discharging. However, due to the characteristic of a sudden drop in voltage before replacing the battery, it is hard to replace the battery before discharging. In this study, we propose a measurement technique for battery lifetime estimation based on voltage recovery measurement. The voltage recovery time of a primary lithium battery was measured using electronic load, which can load specific current, same as embedded system. The result shows that the voltage recovery time of the primary lithium battery became slower as battery capacity decreased, which can be implemented in embedded system.
   </p>
 </details>   
-<p/>
-<p/>
+<p></p>
+<p></p>
 
 **End-to-End Joint Time–Space Synchronization of GPS and Video for Football Game Analysis**   
 Changjo Kim, **Minji Kang**, Geonhee Jo, Miru Hong, Jinsung Yoon, and Sang-Ki Ko   
