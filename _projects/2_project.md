@@ -1,18 +1,20 @@
 ---
 layout: page
-title: project 2
-description: a project with a background image and giscus comments
+title: Development of Demonstration Technology for Digital Solutions for Remote Monitoring, Diagnostis, and Safety Management of Time-Series Equipment Data
+description: 
 img: assets/img/3.jpg
 importance: 2
 category: work
 giscus_comments: true
 ---
 
-Every project has a beautiful feature showcase page.
-It's easy to include images in a flexible 3-column grid format.
-Make your photos 1/3, 2/3, or full width.
-
-To give your project a background in the portfolio page, just add the img tag to the front matter like so:
+1. Project description
+   a. Development of data-driven anomaly detection technology
+   b. Development of anomaly detection technology that discovers insights based solely on data, without domain-specific knowledge
+   c. Development of technology that enables anomaly detection based solely on data, excluding information about internal facilities or the environment
+   d. Development of a platform to verify the results of feature analysis and visualization—including regression, clustering, and classification—of safety data
+       - Implementation of an API server and client for data visualization in MLOps
+       - Seamless integration with the remote monitoring system for facility safety management
 
     ---
     layout: page
