@@ -22,7 +22,8 @@ I am a researcher who worked at Korea Electronics Technical Institute. My resear
   </p>
 </details>   
 
-<br>
+<br/>
+---
 
 
 **SoC Estimation of Lithium Thionyl Chloride Battery Using Voltage Recovery Time**  
@@ -40,7 +41,8 @@ I am a researcher who worked at Korea Electronics Technical Institute. My resear
   </p>
 </details>
 
-&nbsp;
+<br/>
+---
 
 
 **Battery Lifetime Estimation System for IoT Devices using Voltage Measurement**  
@@ -53,6 +55,8 @@ Seongseop Kim, **Minji Kang**, Youngmin Kwon, Seungwoo Lee
   </p>
 </details>   
 
+<br/>
+---
 
 
 **End-to-End Joint Time–Space Synchronization of GPS and Video for Football Game Analysis**   
