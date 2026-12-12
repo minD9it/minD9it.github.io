@@ -272,11 +272,63 @@
       </details> 
       <br>
       <div class="tags">
+        <span class="tag">Python</span>
         <span class="tag">Machine Leaerning</span>
         <span class="tag">Prediction</span>
-        <span class="tag">Python</span>
+        <span class="tag">Battery</span>
       </div>
     </article>
+
+    <article class="project-item" id="p3" data-category="undergraduate">
+      <div class="project-header">
+        <h3>GPS-Video Video Frame Synchronization</h3>
+        <span class="project-period">2020.09 - 2021.02 · Team project</span>
+      </div>
+      <p class="project-summary">
+        Synchronizing GPS-Video by time frame to improve the accuracy of football match video analysis
+      </p>
+      <details>
+        <ol class="nested">
+          <li>
+            When soccer game footage and GPS data are available but analyzing the game is difficult due to various factors, this approach synchronizes the time axes of the two datasets to enable more accurate analysis
+          </li>
+          <li>
+            Read various object detection papers and reviewed the code
+            <ol>
+              <li>Development of data-driven anomaly detection technology</li>
+            </ol>
+          </li>
+          <li>
+            Conducted experiments using these three methods to determine which one performs best
+            <ol>
+              <li>Hungarian algorithm, frame vectorization, Gaussian kernel</li>
+            </ol>
+          </li>
+          <li>
+            Generate a transformation matrix M to align the coordinates of the stadium in the video with the GPS coordinates
+            <ol>
+              <li>Further research: find a method to automatically determine M through training</li>
+            </ol>
+          </li>
+          <li>
+            Experiments
+            <ol>
+              <li>Calculate the Euclidean distance between video frames and GPS frames, and identify the matching frame with the shortest distance
+Experimented with the Hungarian algorithm, using distance as the cost function</li>
+              <li>Divided the video frames and GPS frames into a grid, calculated the vectors of coordinates within each section, and identified the frame with the smallest vector as the matching frame</li>
+              <li>Experimented using a Gaussian kernel to identify the frame with the smallest difference as the matching frame</li>
+            </ol>
+          </li>
+        </ol>
+      </details>
+    </article>
+    <br>
+      <div class="tags">
+        <span class="tag">Python</span>
+        <span class="tag">Object Detection</span>
+        <span class="tag">Multimodal</span>
+        <span class="tag">Sensor Fusion</span>
+      </div>
   </div>
 
   <footer>© 2026 Minji Kang</footer>
