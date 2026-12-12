@@ -5,6 +5,60 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Minji Kang</title>
   <link rel="stylesheet" href="style.css" />
+  <style>
+    .business-card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      max-width: 480px;               /* 4개 항목이 여유롭게 들어가도록 가로 폭 설정 */
+      min-height: 230px;              /* 실제 명함 느낌의 황금 비율 */
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 28px 32px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+    }
+    
+    .bc-top h4 {
+      font-size: 1.25rem;
+      margin: 0 0 6px 0;
+    }
+    
+    .bc-role {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin: 0;
+    }
+    
+    .bc-links {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr); /* 4개 항목을 2x2로 깔끔하게 배치 */
+      gap: 12px 16px;
+      border-top: 1px solid var(--border);
+      padding-top: 18px;
+      margin-top: 24px;
+      font-size: 0.88rem;
+    }
+    
+    .bc-links a {
+      display: flex;
+      flex-direction: column;         /* 라벨(Email 등) 위, 주소 아래로 정돈 */
+      color: inherit;
+      text-decoration: none;
+      transition: opacity 0.2s;
+    }
+    
+    .bc-links a:hover {
+      opacity: 0.65;
+    }
+    
+    .bc-links .label {
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--muted);
+      margin-bottom: 2px;
+    }
+  </style>
 </head>
 <body>
   <nav>
@@ -20,18 +74,26 @@
     </div>
   </nav>
 
-  <h2>Minji Kang</h2>
-  <p>Prospective Master's Student</p>
-  <br/>
-  
-  <p>E-mail: minji.kang0408 (at) gmail (dot) com</p>
-  <br/>
-  
-  <p>
-    <a href="https://github.com/minD9it">GitHub</a> | <a href="https://www.linkedin.com/in/minji-kang-175ba4337/">LinkedIn</a> | <a href="https://drive.google.com/file/d/10G4yFi8qjP1STT5T7OcOA5Ip2yQw80u1/view?usp=drive_link">CV</a>
-  </p>
-    
-  
+  <div class="business-card">
+    <div class="bc-top">
+      <h2>Minji Kang</h2>
+      <p class="bc-role">Prospective Master's Student</p>
+    </div>
+      
+    <div class="bc-links">
+      <span class="label">Email</span> minji (dot) kang0408 (at) gmail (dot) com
+      <a href="https://www.linkedin.com/in/minji-kang-175ba4337/" target="_blank">
+        <span class="label">LinkedIn</span> /in/minji-kang
+      </a>
+      <a href="https://github.com/minD9it" target="_blank">
+        <span class="label">GitHub</span> @minD9it
+      </a>
+      <a href="https://drive.google.com/file/d/10G4yFi8qjP1STT5T7OcOA5Ip2yQw80u1/view?usp=drive_link" target="_blank">
+        <span class="label">CV</span> Download PDF ↗
+      </a>
+    </div>
+</div>
+
   <footer>© 2026 Minji Kang</footer>
 </body>
 </html>
