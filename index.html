@@ -22,13 +22,14 @@
     }
     .thumbnail img,
     .thumbnail iframe {
-      width: 100%;
-      height: 100%;
+      width: 45%;
+      aspect-ratio: 16 / 9;
+      height: auto;
       object-fit: cover;       /* 비율을 유지하면서 썸네일 크기에 꽉 채움 */
       border-radius: 8px;
       border: 1px solid var(--border);
     }
-    .card-content h3 {
+    .card-content h5 {
       font-size: 1.05rem;
       margin-bottom: 8px;
     }
@@ -69,7 +70,7 @@
       <img src="sources/img/battery.png" alt="battery project">
       </div>
       <div class="card-content">
-        <h3>Battery state-of-Charge Prediction</h3>  
+        <h5>Battery state-of-Charge Prediction</h5>  
         <p>Remaining-capacity prediction of lithium primary batteries</p>
       </div>
     </div>
@@ -79,7 +80,7 @@
         <iframe width="500" height ="300" src="https://www.youtube.com/embed/VWWfK5P3xgo" title="Word Cube Deme Video" frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin"></iframe>
       </div>
       <div class="card-content">
-        <h3>Word Cube</h3>
+        <h5>Word Cube</h5>
         <p>Summer Internship Game Project, voice-recognition game</p>
       </div>
     </div>
