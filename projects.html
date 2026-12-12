@@ -122,7 +122,9 @@
         <h3>Development of Demonstration Technology for Digital Solutions for Remote Monitoring, Diagnostis, and Safety Management of Time-Series Equipment Data</h3>
         <span class="project-period">2024.01 - 2025.08 · Team project</span>
       </div>
-      <p class="project-summary"> </p>
+      <p class="project-summary">
+        Visualization time-series equipment data using Streamlit to diagnose
+      </p>
       <details>
         <ol class="nested">
           <li>
@@ -136,6 +138,68 @@
                 <ul>
                   <li>Implementation of an API server and client for data visualization in MLOps</li>
                   <li>Seamless integration with the remote monitoring system for facility safety management</li>
+                </ul>
+              </li>
+            </ol>
+          </li>
+          
+          <li>
+            Project issue
+            <ol>
+              <li>
+                Preprocessing data to detect anomaly data
+                <ul>
+                  <li>For the data preprocessing stage, first analyze the data distribution and then perform clustering</li>
+                  <li>Data points not included in any cluster are classified as outliers</li>
+                  <li>Experiments on optimal clustering methods to minimize model complexity</li>
+                </ul>
+              </li>
+              <li>
+                Insufficient time-series data for model training
+                <ul>
+                  <li>Three sets of 24-hours data at one-second intervals</li>
+                </ul>
+              </li>
+              <li>
+                Using data augmentation models
+                <ul>
+                  <li>Data augmentation for training and generating time-series-based anomaly detection models</li>
+                  <li>Used models: TimeGAN, TimeVAE(PyTorch)</li>
+                </ul>
+              </li>
+              <li>
+                Set up a Kubeflow MLOps environment
+                <ul>
+                  <li>Errors occurred during the build and apply of Kubeflow manifests; pods failed to deploy</li>
+                  <li>Internal error</li>
+                  <li>Determined to be a compatibility issue between library versions</li>
+                </ul>
+              </li>
+            </ol>
+          </li>
+
+          <li>
+            Build MLOps
+            <ol>
+              <li>
+                Model pipeline design and implementation
+                <ul>
+                  <li>Integration with real-time data reception platform</li>
+                  <li>Pipeline workflow: "Data load - Preprocessing - Training - Model Storage - Prediction"</li>
+                </ul>
+              </li>
+              <li>
+                Create of real-time safety data visualization
+                <ul>
+                  <li>Visualization real-time data status by updating the graph every 30 seconds</li>
+                </ul>
+              </li>
+              <li>
+                Model update
+                <ul>
+                  <li>Solution for performance degradation issues</li>
+                  <li>Configure model updates at arbitrary intervals (1-2 hours)</li>
+                  <li>Optimize performance by training the model using real-time cumulative data</li>
                 </ul>
               </li>
             </ol>
