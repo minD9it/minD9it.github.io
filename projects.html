@@ -6,7 +6,6 @@
   <title>Minji Kang | Projects</title>
   <link rel="stylesheet" href="style.css" />
   <style>
-    /* projects.html 전용 추가 스타일 */
     .filter-bar {
       display: flex;
       gap: 8px;
@@ -68,41 +67,30 @@
       font-size: 0.9rem;
       font-weight: 500;
     }
-    .project-ordered {
-  padding-left: 20px;
-  margin-bottom: 16px;
-  color: var(--text);
-  font-size: 0.93rem;
-}
-
-.project-ordered > li {
-  margin-bottom: 12px;
-}
-
-/* 2단계: A., B. */
-.project-ordered ol[type="A"] {
-  padding-left: 20px;
-  margin-top: 6px;
-  color: var(--text);
-  font-size: 0.9rem;
-}
-
-.project-ordered ol[type="A"] > li {
-  margin-bottom: 6px;
-}
-
-/* 3단계: a., b. */
-.project-ordered ol[type="a"] {
-  padding-left: 18px;
-  margin-top: 4px;
-  color: var(--muted);
-  font-size: 0.86rem;
-}
-
-.project-ordered ol[type="a"] > li {
-  margin-bottom: 3px;
-}
-
+      .project-ordered {
+    padding-left: 20px;
+    margin-bottom: 16px;
+    color: var(--text);
+    font-size: 0.93rem;
+    }
+    
+    .nested {
+      list-style-type: decimal;
+      padding-left: 20px;
+    }
+    .nested ol {
+      list-style-type: lower-alpha;
+      padding-left: 24px;
+      margin-top: 4px;
+    }
+    .nested ul { 
+      list-style-type: disc;
+      padding-left: 22px;
+      margin-top: 4px;
+    }
+    .nested li {
+      margin-bottom: 4px;
+    }
   </style>
 </head>
 <body>
@@ -121,7 +109,6 @@
 
   <h1>Projects</h1>
 
-  <!-- 카테고리 필터 버튼 -->
   <div class="filter-bar">
     <button class="filter-btn active" data-filter="all">All</button>
     <button class="filter-btn" data-filter="keti">Korea Electronics Technology Institue(KETI)</button>
@@ -129,7 +116,6 @@
     <button class="filter-btn" data-filter="internship">Software Engineer Internship</button>  
   </div>
 
-  <!-- 프로젝트 목록 -->
   <div class="project-list">
     <article class="project-item" id="p1" data-category="keti">
       <div class="project-header">
@@ -139,22 +125,23 @@
       <p class="project-summary">
         Predict the remaining capacity of primary batteries with diverse characteristics of batteries
       </p>
-      <ul class="project-points">
-        <ol>
-          <li>Project Description</li>
-          <ol type="A">
+      <ol class="nested">
+        <li>
+          Project Description
+          <ol>
             <li>Development of Machine Learning-Based Remaining Capacity </li>
             <li>Prediction Technology for Primary Batteries</li>
             <li>Analysis of Primary Battery Data and Training of Data-Driven </li>
             <li>Remaining Capacity Prediction Models Lightweighting of Trained Models for Embedded Systems</li>
-            <li>Accuracy Analysis of Remaining Capacity Prediction Technology</li>
-            <ol type="a">
-              <li></li>
-            </ol>
+            <li>Accuracy Analysis of Remaining Capacity Prediction Technology
+              <ul>
+                <li></li>
+              </ul>
+            </li>
           </ol>
-          
-        </ol>
-      </ul>
+        </li>
+      </ol>
+      
       <div class="tags">
         <span class="tag">Machine Leaerning</span>
         <span class="tag">Prediction</span>
