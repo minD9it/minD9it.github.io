@@ -23,8 +23,10 @@
     .thumbnail img,
     .thumbnail iframe {
       width: 350px;
+      max-width: 60%;
       aspect-ratio: 16 / 9;
       height: auto;
+      felx-shrink: 0;
       object-fit: cover;       /* 비율을 유지하면서 썸네일 크기에 꽉 채움 */
       border-radius: 8px;
       border: 1px solid var(--border);
