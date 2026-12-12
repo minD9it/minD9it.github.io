@@ -5,6 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Minji Kang</title>
   <link rel="stylesheet" href="style.css" />
+  <style>
+    .card img.thumbnail {
+      display: block;
+      width: 200px;
+      max-width: 100%;
+      height: auto;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+    }
+    .card h5 { margin-bottom: 8px; }
+  </style>
 </head>
 <body>
   <nav>
@@ -20,7 +31,7 @@
     </div>
   </nav>
 
-  <h1>Minji Kang</h1>
+  <h3>Minji Kang</h3>
   <h5>AI researcher | Applied AI & Intelligent Systems | Reliable AI | Robust AI</h5>
   <p class="subtitle">
     I am a researcher who worked at Korea Electronics Technical Institute(KETI). 
@@ -29,18 +40,21 @@
   </p>
   <br/>
 
-  <h1>Selected Research & Projects</h1>
-  <h4>Battery state-of-Charge Prediction</h4>
-  <p>Remaining-capacity prediction of lithium primary batteries</p>
-  <a href="projects.html"> <img src="sources/img/battery.png" alt="battery project" style="width: 100%; height: auto;"> </a>
-  <br/>
-  <h4>Word Cube</h4>
-  <p>Summer Internship Game Project, voice-recognition game</p>
-  <iframe width="100%" height ="400" src="https://www.youtube.com/embed/VWWfK5P3xgo" title="Word Cube Deme Video" frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    referrerpolicy="strict-origin-when-cross-origin"></iframe>
+  <h3>Selected Research & Projects</h3>
+  <div class="grid2">
+    <div class="card">
+      <h5>Battery state-of-Charge Prediction</h5>  
+      <p>Remaining-capacity prediction of lithium primary batteries</p>
+      <a href="projects.html"> <img src="sources/img/battery.png" alt="battery project" class="thumbnail"> </a>
+    </div>
 
-  
-    
+    <div class="card">
+      <h5>Word Cube</h5>
+      <p>Summer Internship Game Project, voice-recognition game</p>
+      <iframe width="500" height ="300" src="https://www.youtube.com/embed/VWWfK5P3xgo" title="Word Cube Deme Video" frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    </div>
+  </div>
   
   <footer>© 2026 MinjiKang</footer>
 </body>
