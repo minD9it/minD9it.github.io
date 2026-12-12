@@ -6,15 +6,36 @@
   <title>Minji Kang</title>
   <link rel="stylesheet" href="style.css" />
   <style>
-    .card img.thumbnail {
-      display: block;
-      width: 200px;
-      max-width: 100%;
-      height: auto;
+    .card2 {
+      display: flex;     
+      align-items: center;
+      gap: 20px;          
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+    }
+    .thumbnail {
+      flex-shrink: 0;          /* 텍스트가 길어져도 사진이 찌그러지지 않게 방지 */
+      width: 140px;            /* 원하는 썸네일 가로 크기 */
+      height: 100px;           /* 원하는 썸네일 세로 크기 */
+    }
+    .thumbnail {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;       /* 비율을 유지하면서 썸네일 크기에 꽉 채움 */
       border-radius: 8px;
       border: 1px solid var(--border);
     }
-    .card h5 { margin-bottom: 8px; }
+    .card-content h3 {
+      font-size: 1.05rem;
+      margin-bottom: 8px;
+    }
+    .card-content p {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-bottom: 0;        /* 카드 하단 여백이 중복되지 않도록 마지막 문단 여백 제거 */
+    }
   </style>
 </head>
 <body>
@@ -41,15 +62,17 @@
   <br/>
 
   <h3>Selected Research & Projects</h3>
-  <div class="grid2">
-    <div class="card">
-      <h5>Battery state-of-Charge Prediction</h5>  
+  <div class="grid">
+    <div class="card2">
+      <img src="sources/img/battery.png" alt="battery project" class="thumbnail">
+      <div class="card-content">
+      <h3>Battery state-of-Charge Prediction</h3>  
       <p>Remaining-capacity prediction of lithium primary batteries</p>
-      <a href="projects.html"> <img src="sources/img/battery.png" alt="battery project" class="thumbnail"> </a>
+      </div>
     </div>
 
-    <div class="card">
-      <h5>Word Cube</h5>
+    <div class="card2">
+      <h3>Word Cube</h3>
       <p>Summer Internship Game Project, voice-recognition game</p>
       <iframe width="500" height ="300" src="https://www.youtube.com/embed/VWWfK5P3xgo" title="Word Cube Deme Video" frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     referrerpolicy="strict-origin-when-cross-origin"></iframe>
