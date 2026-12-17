@@ -7,6 +7,10 @@
   <title>Minji Kang | Research</title>
   <link rel="stylesheet" href="style.css" />
   <style>
+    .grid2 { display: grid;  grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    .card ul { color: var(--muted); padding-left: 24px; margin: 0; }
+    .card li { margin-bottom: 4px; }
+    
     .filter-bar {
       display: flex;
       gap: 8px;
@@ -28,10 +32,6 @@
       border-color: var(--accent);
       font-weight: 600;
     }
-    
-    .grid2 { display: grid;  grid-template-columns: repeat(2, 1fr); gap: 16px; }
-    .card ul { color: var(--muted); padding-left: 24px; margin: 0; }
-    .card li { margin-bottom: 4px; }
   </style>
 </head>
 <body>
@@ -54,9 +54,9 @@
     <button class="filter-btn" data-filter="interests">Research Interests</button>
     <button class="filter-btn" data-filter="expertise">Technical Experties</button>
   </div>
-  
-  <h3>Research Interests</h3><br>
+
   <div class="grid2" data-category="interests">
+    <h3>Research Interests</h3><br>
     <div class="card">
       <h3>Reliable and Robust AI</h3>
       <p>Developing intelligent systems that maintain reliable performance under challenging and uncertain real-world conditions</p>
@@ -89,8 +89,8 @@
   </div>
   <br>
 
-  <h3>Technical Expertise</h3<br>
   <div class="grid2" data-category="expertise">
+    <h3>Technical Expertise</h3<br>
     <div class="card">
       <h3>AI & Research</h3>
       <ul>
