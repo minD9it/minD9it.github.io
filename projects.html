@@ -74,14 +74,14 @@
     font-size: 0.93rem;
     }
     
-    .prj {
+    /* .prj {
       margin-bottom: 16px;
       border: 1px solid #ddd;
       border-radius: 8px;
       padding: 14px 18px;
-    }
+    } */
     
-    /* .project summary {
+    /* .prj summary {
       cursor: pointer;
       display: flex;
       justify-content: space-between;
@@ -93,28 +93,24 @@
       padding: 12px 4px 4px;
       line-height: 1.7;
     }
-    
     .prj-content h4 {
       margin: 18px 0 6px;
     }
-    
+    .prj-content > ul {
+      list-style-type: disc;
+    }
+    .prj-content ul ul {
+      list-style-type: lower-alpha;
+    }
+    .prj-content ul ul ul{
+      list-style-type: lower-roman;
+    }
     .prj-content ul {
       padding-left: 22px;
       margin: 6px 0;
-    }
-    
+    ]
     .prj-content li {
       margin-bottom: 5px;
-    }
-    
-    .prj-period {
-      font-size: 0.85rem;
-      color: #888;
-    }
-    
-    .tech-stack {
-      font-size: 0.9rem;
-      color: #666;
     }
     
     .img-wrap {
@@ -160,7 +156,7 @@
       <p class="project-summary">
         Visualization time-series equipment data using Streamlit to diagnose
       </p>
-      <details class="prj">
+      <details>
         <div class="prj-content">
           <h4>Project Description</h4>
           <ul>
@@ -175,11 +171,8 @@
               </ul>
             </li>
           </ul>
-        <ol class="nested">
-          
-          <li>
-            Project issue
-            <ol>
+          <h4>Project issue</h4>
+            <ul>
               <li>
                 Preprocessing data to detect anomaly data
                 <ul>
@@ -209,12 +202,10 @@
                   <li>Determined to be a compatibility issue between library versions</li>
                 </ul>
               </li>
-            </ol>
-          </li>
-
-          <li>
-            Build MLOps
-            <ol>
+            </ul>
+        
+            <h4>Build MLOps</h4>
+            <ul>
               <li>
                 Model pipeline design and implementation
                 <ul>
@@ -239,9 +230,8 @@
                   <li>Optimize performance by training the model using real-time cumulative data</li>
                 </ul>
               </li>
-            </ol>
+            </ul>
           </li>
-        </ol>
         </div>
       </details> 
       <br>
