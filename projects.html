@@ -149,7 +149,7 @@
   <div class="project-list">
     <article class="project-item" id="p1" data-category="keti">
       <div class="project-header">
-        <h3>Demonstration Technology for Digital Solutions for Remote Monitoring, Diagnostis, and Safety Management of Time-Series Equipment Data</h3>
+        <h3>Development of a Digital Platform for Remote Monitoring, Diagnostics, and Safety Management of Time-Series Industrial Equipment</h3>
         <span class="project-period">01.2024 - 08.2025 · Team project</span>
       </div>
       <p class="project-summary">
@@ -160,74 +160,73 @@
         <div class="prj-content">
           <h4>Overview</h4>
           <ul>
-            <li>Development of data-driven anomaly detection technology</li>
-            <li>Development of anomaly detection technology that discovers insights based solely on data, without domain-specific knowledge</li>
-            <li>Development of technology that enables anomaly detection based solely on data, excluding information about internal facilities or the environment</li>
+            <li>Developed data-driven anomaly detection techniques</li>
+            <li>Designed methods to discover meaningful patterns and insights from data without relying on domain-specific knowledge</li>
+            <li>Established an approach to anomaly detection using operational data alone, without requiring prior knowledge of internal facility structures or environmental conditions</li>
             <li>
-              Development of a platform to verify the results of feature analysis and visualization—-including regression, clustering, and classification of safety data
+              Built a platform for validating feature analysis results and visualizing safety data through regression, clustering, and classification
               <ul>
-                <li>Implementation of an API server and client for data visualization in MLOps</li>
-                <li>Seamless integration with the remote monitoring system for facility safety management</li>
+                <li>Implemented API servers and clients for data visualization within the MLOps pipeline and Streamlit</li>
+                <li>Integrated the platform with the remote monitoring system for facility safety management</li>
               </ul>
             </li>
           </ul>
           <h4>Technical Challenges</h4>
             <ul>
               <li>
-                Preprocessing data to detect anomaly data
+                Data preprocessing data for anomaly detection
                 <ul>
-                  <li>For the data preprocessing stage, first analyze the data distribution and then perform clustering</li>
-                  <li>Data points not included in any cluster are classified as outliers</li>
-                  <li>Experiments on optimal clustering methods to minimize model complexity</li>
+                  <li>Analyzed data distributions and performed clustering to identify underlying patterns</li>
+                  <li>Identified data points that did not belong to any cluster as outliers</li>
+                  <li>Evaluated different clustering algorithms to minimize model complexity while maintaining detection performance</li>
                 </ul>
               </li>
               <li>
-                Insufficient time-series data for model training
+                Limited time-series data for model training
                 <ul>
-                  <li>Three sets of 24-hours data at one-second intervals</li>
+                  <li>Worked with only three 24-hour datasets sampled at one-second intervals</li>
                 </ul>
               </li>
               <li>
-                Using data augmentation models
+                Time-series data augmentation
                 <ul>
-                  <li>Data augmentation for training and generating time-series based anomaly detection models</li>
-                  <li>Used models: TimeGAN, TimeVAE(PyTorch)</li>
+                  <li>Applied data augmentation techniques to generate synthetic time-series data for training anomaly detection models</li>
+                  <li>Utilized TimeGAN, TimeVAE (PyTorch)</li>
                 </ul>
               </li>
               <li>
-                Set up a Kubeflow MLOps environment
+                Kubeflow-Based MLOps Environment Setup
                 <ul>
-                  <li>Errors occurred during the build and apply of Kubeflow manifests; pods failed to deploy</li>
-                  <li>Internal error</li>
-                  <li>Determined to be a compatibility issue between library versions</li>
+                  <li>Encountered deployment failures during the application of Kubeflow manifests, preventing pods from launching</li>
+                  <li>Investigated internal deployment errors and identified library version incompatibilities as the underlying cause</li>
                 </ul>
               </li>
             </ul>
         
-            <h4>Building MLOps</h4>
+            <h4>Building MLOps Pipeline</h4>
             <ul>
               <li>
                 Model pipeline design and implementation
                 <ul>
-                  <li>Integration with real-time data reception platform</li>
-                  <li>Pipeline workflow: "Data load - Preprocessing - Training - Model Storage - Prediction"</li>
+                  <li>Integrated the pipeline with the real-time data ingestion platform</li>
+                  <li>Designed and implemented an end-to-end workflow: "Data load - Preprocessing - Training - Model Storage - Prediction"</li>
                   <figure class="img-wrap">
                     <img src="sources/img/MLOps architecture.png" alt="anomaly detection" style="width:100%">
                   </figure>
                 </ul>
               </li>
               <li>
-                Create of real-time safety data visualization
+                Real-time safety data visualization
                 <ul>
-                  <li>Visualization real-time data status by updating the graph every 30 seconds</li>
+                  <li>Implemented real-time visualization of equipment safety data, with dashboard graphs refreshed every 30 seconds</li>
                 </ul>
               </li>
               <li>
-                Model update
+                Automated model updates and performance optimization
                 <ul>
-                  <li>Solution for performance degradation issues</li>
-                  <li>Configure model updates at arbitrary intervals (1-2 hours)</li>
-                  <li>Optimize performance by training the model using real-time cumulative data</li>
+                  <li>Addressed model performance degradation over time</li>
+                  <li>Configured periodic model updates at customizable intervals (every 1–2 hours)</li>
+                  <li>Improved model performance by retraining with continuously accumulated real-time data</li>
                 </ul>
               </li>
             </ul>
@@ -247,7 +246,7 @@
 
     <article class="project-item" id="p2" data-category="keti">
       <div class="project-header">
-        <h3>Building Technology for Predicting the Operational Lifespan and Measuring the Remaining Charge of Primary lithium Thionyl Chloride Batteries for Industrial IoT Devices</h3>
+        <h3>Remaining Capacity Estimation Prediction of Primary Lithium Thionyl Chloride Batteries for Industrial IoT Devices</h3>
         <span class="project-period">08.2021 - 12.2023 · Team project</span>
       </div>
       <p class="project-summary">
@@ -258,39 +257,43 @@
         <div class="prj-content">
           <figure class="img-wrap">
             <img src="sources/img/battery.png" alt="battery project" style="width:100%">
-            <figcaption>Battery remaining capacity prediction Top model</figcaption>
+            <figcaption>Top model for remaining capacity prediction</figcaption>
           </figure>
           
           <h4>Overview</h4>
             <ul>
-              <li>Development of Machine Learning-Based Remaining Capacity </li>
-              <li>Prediction Technology for Primary Batteries</li>
-              <li>Analysis of Primary Battery Data and Training of Data-Driven </li>
-              <li>Remaining Capacity Prediction Models Lightweighting of Trained Models for Embedded Systems</li>
-              <li>Accuracy Analysis of Remaining Capacity Prediction Technology
-              </li>
+              <li>Development of machine learning-based remaining capacity prediction methods for primary batteries</li>
+              <li>Analysis of primary battery data and training of data-driven remaining capacity prediction models</li>
+              <li>Models lightweighting for embedded systems deployment</li>
+              <li>Performance evaluation of remaining capacity prediction models</li>
             </ul>
 
           <h4>Key Outcome</h4>
             <ul>
-              <li>Analyzed the characteristics of batteries' data for predicting the remaining capacity</li>
-              <li>Created the remaining capacity prediction technology through training based on the data</li>
-              <li>Lightweighting techniques apply for embedded systems and verification of operation</li>
-              <li>Achieved a prediction accuracy of over 95%</li>
+              <li>Analyzed bettry data characteristics to identify key factors affecting remaining capacity</li>
+              <li>Created the remaining capacity prediction model through data-driven training</li>
+              <li>Applied model lightweighting techniques for embedded systems deployment and verified operational performance</li>
+              <li>Achieved over 95% prediction accuracy</li>
             </ul>
         
             <h4>My Contributions</h4>
             <ul>
-              <li>Data analysis</li>
-              <li>Model training and lightweighting</li>
-              <li>Implementation in embedded systems</li>
-              <li>
-                Development of remaining capacity prediction algorithm
+              <li>Battery data analysis
                 <ul>
-                  <li>Built firmware for training and optimizing a python-based remaining capacity prediction model (RandomForest)</li>
-                  <li>Languaged and tools used: Python, C, ARM-based IDE</li>
+                  <li>Analyzed voltage, current, temperature, and state-of-charge (SoC) data collected under approximately 30 experimental conditions</li>
+                  <li>Investigated the effects of varying operating conditions, including temperature and current profiles, on battery discharge characteristics</li>
+                  <li>Identified relevant data patterns and features for remaining capacity prediction</li>
                 </ul>
-              <li>Conducted discharge experiments comparing EDLC-coupled and uncoupled batteries</li>
+              </li>
+              <li>Model training and lightweighting</li>
+              <li>Embedded system implementation</li>
+              <li>
+                 Remaining capacity prediction algorithm development
+                <ul>
+                  <li>Development of firmware for deploying and optimizing a Python-based Random Forest prediction model</li>
+                  <li>Languages and tools: Python, C, and ARM-based IDE</li>
+                </ul>
+              <li>Comparative discharge experiments using EDLC-coupled and non-EDLC-coupled batteries</li>
             </ul>
         </div>
       </details> 
@@ -323,16 +326,17 @@
           <h4>Problem Background and Motivation</h4>
           <ul>
             <li>
-              When soccer game footage and GPS data are available but analyzing the game is difficult due to various factors, this approach synchronizes the time axes of the two datasets to enable more accurate analysis
+              Addressed the challenge of analyzing soccer matches by synchronizing video footage with GPS tracking data, enabling more accurate and comprehensive game analysis
             </li>
           </ul>
 
           <h4>Preparation</h4>
           <ul>
             <li>
-              Read various 'object detection' papers and reviewed the code
+              Reviewed research papers and implementation code related to object detection and multi-object tracking
               <ul>
-                <li>R-CNN, DeepSORT, Detectron2, YOLOv5, DeepSORT + YOLOv5</li>
+                <li>Explored R-CNN, Detectron2, YOLOv5, and DeepSORT</li>
+                <li>Investigated the integration of YOLOv5 and DeepSORT for player detection and tracking</li>
               </ul>
             </li>
           </ul>
@@ -340,27 +344,43 @@
           <h4>Overview</h4>
           <ul>
             <li>
-              Conducted experiments using these three methods to determine which one performs best
+              Evaluated three approaches for matching video frames with GPS tracking data:
               <ul>
-                <li>Hungarian algorithm, Frame vectorization, Gaussian kernel</li>
+                <li>Hungarian algorithm</li> 
+                <li>Frame vectorization</li>
+                <li>Gaussian kernel density estimation (KDE)</li>
               </ul>
             </li>
           </ul>
         <ul>
           <li>
-            Generate a transformation matrix M to align the coordinates of the stadium in the video with the GPS coordinates
+            Generated a transformation matrix (M) to align stadium coordinates in video frames with GPS coordinates
             <ul>
-              <li>Subsequent research: find a method to automatically determine M through training</li>
+              <li>Identified automatic estimation of the transformation matrix through model training as a direction for future research</li>
             </ul>
           </li>
         </ul>
         
           <h4>Experiments</h4>
             <ul>
-              <li>Calculate the Euclidean distance between video frames and GPS frames, and identify the matching frame with the shortest distance
-Experimented with the Hungarian algorithm, using distance as the cost function</li>
-              <li>Divided the video frames and GPS frames into a grid, calculated the vectors of coordinates within each section, and identified the frame with the smallest vector as the matching frame</li>
-              <li>Experimented using a Gaussian kernel to identify the frame with the smallest difference as the matching frame</li>
+              <li>Hungarian algorithm-based matching
+                <ul>
+                  <li>Calculated Euclidean distances between player positions in video frames and GPS tracking data</li>
+                  <li>Used the distances as a cost function in the Hungarian algorithm to identify optimal frame correspondences</li>
+                </ul>
+              </li>
+              <li>Frame vectorization-based matching
+                <ul>
+                  <li>Divided video frames and GPS tracking data into grid-based regions</li>
+                  <li>Represented player positions within each region as vectors and identified corresponding frames based on vector similarity</li>
+                </ul>
+              </li>
+              <li>Gaussian KDE-based matching
+                <ul>
+                  <li>Applied Gaussian kernel density estimation to generate heatmaps representing the spatial distributions of player positions</li>
+                  <li>Compared the generated heatmaps to identify the most closely matched frames between video footage and GPS tracking data</li>
+                </ul>
+              </li>
             </ul>
         </div>
       </details>
@@ -387,10 +407,10 @@ Experimented with the Hungarian algorithm, using distance as the cost function</
           <h4>Planning</h4>
             <ul>
               <li>
-                Overall Flowchart
+                Overall user flowchart
                 <ul>
-                  <li>Understanding the gameplay flow from the user's perspective</li>
-                  <li>The detailed flow on each screen</li>
+                  <li>Mapped the overall gameplay flow from the user's perspective</li>
+                  <li>Defined screen-specific interactions and navigation flows</li>
                 </ul>
                 <figure class="img-wrap">
                   <img src="sources/img/wordcube flowchart.png" alt="wordcube overall flowchart" style="width:100%">
@@ -400,10 +420,10 @@ Experimented with the Hungarian algorithm, using distance as the cost function</
             </ul>
             <ul>
               <li>
-                UI/UX Design
+                UI/UX design
                 <ul>
-                  <li>Strived to create a simple and user-friendly interface for the default landscape mode</li>
-                  <li>Designed it to accommodate both touch and voice interactions, since the interface is operated via touch and voice</li>
+                  <li>Designed a simple and intuitive interface optimized for landscape orientation</li>
+                  <li>Supported both touch-based and voice-based interactions to accommodate different input methods</li>
                 </ul>
                 <figure class="img-wrap">
                   <img src="sources/img/wordcube initial ui.png" alt="wordcube initial ui" style="width:100%" class="center-img">
@@ -411,9 +431,9 @@ Experimented with the Hungarian algorithm, using distance as the cost function</
                 </figure>
               </li>
               <li>
-                Chat Scenario
+                Dialogue scenario design
                 <ul>
-                  <li>Anticipated a dialogue when the user launces the game</li>
+                  <li>Designed anticipated dialogue flows for user interactions, including the initial game launch and subsequent gameplay</li>
                 </ul>
                 <figure class="img-wrap">
                   <img src="sources/img/wordcube dialogue.png" alt="wordcube dialogue scenario" style="width:70%">
@@ -422,13 +442,30 @@ Experimented with the Hungarian algorithm, using distance as the cost function</
               </li>
             </ul>
           
-          <h4>Frontend</h4>
+          <h4>Frontend Developmentn</h4>
             <ul>
-              <li>Common screens were developed based on UI/UX planning and were broadly divided into sections displaying the user's level, hints, and coins, the main screen, and the settings panel</li>
-              <li>To improve code efficiency, `document.getElementById();`, which was used in the early stages of development, was replaced with `document.querySelector();` to reduce execution delays</li>
-              <li>Used `window.canvas.sendTextQuery(“”)` to allow users to enter an entity and proceed to the next screen</li>
-              <li>When hints were used, they were implemented using modals and a timer created via a function</li>
-              <li>Used `appendChild` and `removeChild` to accurately track the relationships between nodes in the HTML DOM</li>
+              <li>Common UI components
+                <ul>
+                  <li>Implemented shared UI components based on the UI/UX design, including user level, hints, coins, the main game screen, and settings panel</li>
+                </ul>
+              </li>
+              <li>DOM manipulation and performance optimization
+                <ul>
+                  <li>Refined DOM element selection by replacing ``document.getElementById()`` with ``document.querySelector()`` during development</li>
+                  <li>Managed dynamic HTML elements using ``appendChild()`` and ``removeChild()`` to maintain the DOM structure</li>
+                </ul>
+              </li>
+              <li>Voice interaction integration
+                <ul>
+                  <li>Integrated ``window.canvas.sendTextQuery("")`` to enable users to submit entities through voice interactions and navigate to subsequent screens</li>
+                </ul>
+              </li>
+              <li>Hint and timer functionally
+                <ul>
+                  <li>Implemented hint functionality using modal dialogs</li>
+                  <li>Created timer functions to manage time-limited hint interactions</li>
+                </ul>
+              </li>
             </ul>
           
         </div>
@@ -465,21 +502,23 @@ Experimented with the Hungarian algorithm, using distance as the cost function</
 
           <h4>Overview</h4>
            <ul>
-            <li>Created drama recommendation AoG using Action on Google and Dialogflow from Google platform</li>
-            <li>Suggest Netflix dramas</li>
+            <li>Developed a voice-based drama recommendation app using Actions on Google and Dialogflow</li>
+            <li>Enabled users to discover Netflix dramas through voice interactions</li>
            </ul>
 
           <h4>Technical Challenges</h4>
           <ul>
-            <li>Since the open API service was discontinued, I tried using an unofficial API, but it was unstable, so I sampled a few dramas to test it out</li>
+            <li>The official Netflix API was no longer available, so I explored an unofficial API as an alternative</li>
+            <li>However, due to its instability, I used a limited selection of dramas to test the recommendation functionality</li>
           </ul>
 
-          <h4>Planning and Building</h4>
+          <h4>Planning and Implementation</h4>
           <ul>
             <li>
-              Process user's Intent using Dialogflow and java
+              Intent processing with Dialogflow and Java
               <ul>
-                <li>Learned new things, such as Intent, Entity from Dialogflow</li>
+                <li>Implemented user intent processing using Dialogflow and Java</li>
+                <li>Learned to define and manage key Dialogflow components, including intents and entities</li>
               </ul>
             </li>
             <figure class="img-wrap">
