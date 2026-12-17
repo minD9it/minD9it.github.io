@@ -312,26 +312,32 @@
         <div class="prj-content">
           <figure class="img-wrap">
             <img src="sources/img/football.png" alt="football" style="width:50%">
-            <figcaption>Aligning GPS logs frame and Video frame</figcaption><br>
+            <figcaption>Aligning GPS logs frame and Video frame</figcaption>
           </figure>
+
+          <h4>Project Problem Background and Motivation</h4>
           <ul>
             <li>
               When soccer game footage and GPS data are available but analyzing the game is difficult due to various factors, this approach synchronizes the time axes of the two datasets to enable more accurate analysis
             </li>
           </ul>
+
+          <h4>Project Preparation</h4>
           <ul>
             <li>
-              Read various object detection papers and reviewed the code
+              Read various 'object detection' papers and reviewed the code
               <ul>
-                <li>Development of data-driven anomaly detection technology</li>
+                <li>R-CNN, DeepSORT, Detectron2, YOLOv5, DeepSORT + YOLOv5</li>
               </ul>
             </li>
           </ul>
+
+          <h4>Project Overview</h4>
           <ul>
             <li>
               Conducted experiments using these three methods to determine which one performs best
               <ul>
-                <li>Hungarian algorithm, frame vectorization, Gaussian kernel</li>
+                <li>Hungarian algorithm, Frame vectorization, Gaussian kernel</li>
               </ul>
             </li>
           </ul>
@@ -339,7 +345,7 @@
           <li>
             Generate a transformation matrix M to align the coordinates of the stadium in the video with the GPS coordinates
             <ul>
-              <li>Further research: find a method to automatically determine M through training</li>
+              <li>Subsequent research: find a method to automatically determine M through training</li>
             </ul>
           </li>
         </ul>
@@ -447,28 +453,33 @@ Experimented with the Hungarian algorithm, using distance as the cost function</
         <div class="prj-content">
           <figure class="img-wrap">
             <img src="sources/img/netflix recommendation demo.png" alt="netflix recommendation demo" style="width:30%">
-            <figcaption>Netflix Drama Recommendation Demo</figcaption><br>
+            <figcaption>Netflix Drama Recommendation Demo</figcaption>
           </figure>
+
+          <h4>Project Overview</h4>
            <ul>
             <li>Created drama recommendation AoG using Action on Google and Dialogflow from Google platform</li>
            </ul>
           <ul>
-              <li>Suggesting Netflix dramas</li>
-              <li>ISSUE: Since the open API service was discontinued, I tried using an unofficial API, but it was unstable, so I sampled a few dramas to test it out</li>
+              <li>Suggest Netflix dramas</li>
           </ul>
+
+          <h4>Technical Challenges</h4>
           <ul>
-            Planning and Building
-            <ul>
-              <figure class="img-wrap">
-                <img src="sources/img/netflix recommendation flowchart.png" alt="netflix drama recommendation flowchart" style="width:50%">
-              </figure>
-              <li>
-                Process user's Intent using Dialogflow and java
-                <ul>
-                  <li>Learned new things, such as Intent, Entity from Dialogflow</li>
-                </ul>
-              </li>
-            </ul>
+            <li>ISSUE: Since the open API service was discontinued, I tried using an unofficial API, but it was unstable, so I sampled a few dramas to test it out</li>
+          </ul>
+
+          <h4>Planning and Building</h4>
+          <ul>
+            <figure class="img-wrap">
+              <img src="sources/img/netflix recommendation flowchart.png" alt="netflix drama recommendation flowchart" style="width:50%">
+            </figure>
+            <li>
+              Process user's Intent using Dialogflow and java
+              <ul>
+                <li>Learned new things, such as Intent, Entity from Dialogflow</li>
+              </ul>
+            </li>
           </ul>
         </div>
       </details>
