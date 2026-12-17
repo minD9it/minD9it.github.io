@@ -1,3 +1,3 @@
 # Minji Kang's personal website
 
-<img width="812" height="916" alt="image" src="https://github.com/user-attachments/assets/44027d51-2d2b-47f2-a252-4dae26f1aaa2" />
+<img width="805" height="915" alt="image" src="https://github.com/user-attachments/assets/80df67f1-cbae-4d6e-94fd-314d32e682b0" />
