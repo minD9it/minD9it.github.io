@@ -150,4 +150,4 @@ footer { color: var(--muted); font-size: 0.85rem; margin-top: 64px; text-align: 
   .card2-content { width: 100%; min-width: 0; box-sizing: border-box; }
 }
 /* research lists*/
-@media (max-width: 600px) { .grid2 { grid-template-columns: 1fr; justify-items: center; width: 100%; } }
+@media (max-width: 600px) { .grid2 { grid-template-columns: minmax(0, 1fr); justify-items: center; width: 100%; } }
