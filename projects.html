@@ -91,12 +91,15 @@
     .nested li {
       margin-bottom: 4px;
     }
-    .center-img {
-      display: block;
-      margin: 0 auto;
-      max-width: 100%;
+    .img-wrap {
+      text-align: center; 
+      margin: 0;          
     }
-
+    .img-wrap figcaption {
+      margin-top: 8px;  
+      font-size: 14px;
+      color: #666;
+    }
   </style>
 </head>
 <body>
@@ -192,7 +195,9 @@
                 <ul>
                   <li>Integration with real-time data reception platform</li>
                   <li>Pipeline workflow: "Data load - Preprocessing - Training - Model Storage - Prediction"</li>
-                  <img src="sources/img/MLOps architecture.png" alt="anomaly detection" style="width:100%" class="center-img">
+                  <figure class="img-wrap">
+                    <img src="sources/img/MLOps architecture.png" alt="anomaly detection" style="width:100%">
+                  </figure>
                 </ul>
               </li>
               <li>
@@ -231,8 +236,10 @@
       </p>
       <details>
         <ol class="nested">
-          <img src="sources/img/battery.png" alt="battery project" style="width:100%" class="center-img">
-          <figcaption class="center-img">Battery remaining capacity prediction Top model</figcaption><br>
+          <figure class="img-wrap">
+            <img src="sources/img/battery.png" alt="battery project" style="width:100%">
+            <figcaption>Battery remaining capacity prediction Top model</figcaption><br>
+          </figure>
           <li>
             Project Description
             <ol>
@@ -293,8 +300,10 @@
       </p>
       <details>
         <ol class="nested">
-          <img src="sources/img/football.png" alt="football" style="width:50%" class="center-img">
-          <figcaption class="center-img">Aligning GPS logs frame and Video frame</figcaption><br>
+          <figure class="img-wrap">
+            <img src="sources/img/football.png" alt="football" style="width:50%">
+            <figcaption>Aligning GPS logs frame and Video frame</figcaption><br>
+          </figure>
           <li>
             When soccer game footage and GPS data are available but analyzing the game is difficult due to various factors, this approach synchronizes the time axes of the two datasets to enable more accurate analysis
           </li>
@@ -355,8 +364,10 @@ Experimented with the Hungarian algorithm, using distance as the cost function</
                   <li>Understanding the gameplay flow from the user's perspective</li>
                   <li>The detailed flow on each screen</li>
                 </ul>
-                <img src="sources/img/wordcube flowchart.png" alt="wordcube overall flowchart" style="width:100%" class="center-img">
-                <figcaption class="center-img">Wordcube Overall Flowchart</figcaption>
+                <figure class="img-wrap">
+                <img src="sources/img/wordcube flowchart.png" alt="wordcube overall flowchart" style="width:100%">
+                <figcaption>Wordcube Overall Flowchart</figcaption>
+                </figure>  
               </li>
               <li>
                 UI/UX Design
@@ -372,8 +383,10 @@ Experimented with the Hungarian algorithm, using distance as the cost function</
                 <ul>
                   <li>Anticipated a dialogue when the user launces the game</li>
                 </ul>
-                <img src="sources/img/wordcube dialogue.png" alt="wordcube dialogue scenario" style="width:70%" class="center-img">
-                <figcaption class="center-img">Wordcube Dialogue Scenario</figcaption>
+                <figure class="img-wrap">
+                  <img src="sources/img/wordcube dialogue.png" alt="wordcube dialogue scenario" style="width:70%">
+                  <figcaption>Wordcube Dialogue Scenario</figcaption>
+                </figure>
               </li>
             </ol>
           </li>
@@ -413,8 +426,10 @@ Experimented with the Hungarian algorithm, using distance as the cost function</
       </p>
       <details>
         <ol class="nested">
-          <img src="sources/img/netflix recommendation demo.png" alt="netflix recommendation demo" style="width:30%" class="center-img">
-          <figcaption class="center-img">Netflix Drama Recommendation Demo</figcaption><br>
+          <figure class="img-wrap">
+            <img src="sources/img/netflix recommendation demo.png" alt="netflix recommendation demo" style="width:30%">
+            <figcaption>Netflix Drama Recommendation Demo</figcaption><br>
+          </figure>
           <li>
             Created drama recommendation AoG using Action on Google and Dialogflow from Google platform
             <ol>
@@ -425,7 +440,9 @@ Experimented with the Hungarian algorithm, using distance as the cost function</
           <li>
             Planning and Building
             <ol>
-              <img src="sources/img/netflix recommendation flowchart.png" alt="netflix drama recommendation flowchart" style="width:50%" class="center-img">
+              <figure class="img-wrap">
+                <img src="sources/img/netflix recommendation flowchart.png" alt="netflix drama recommendation flowchart" style="width:50%">
+              </figure>
               <li>
                 Process user's Intent using Dialogflow and java
                 <ul>
