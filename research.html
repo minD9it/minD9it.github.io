@@ -87,7 +87,6 @@
         <p>E.g. Combining GPS logs and video coordinate data to track football players accurately</p>
     </div>
   </div>
-  <br>
 
   <div class="grid2" data-category="expertise">
     <h3>Technical Expertise</h3<br>
@@ -147,7 +146,7 @@
 
         items.forEach(item => {
           item.style.display = (filter === 'all' || item.dataset.category === filter)
-            ? 'block'
+            ? ''
             : 'none';
         });
       });
