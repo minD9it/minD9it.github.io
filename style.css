@@ -33,6 +33,7 @@
 @media (max-width: 600px) {
   .card2 {
     flex-direction: column;
+    justify-items: center;
     gap: 12px;
     width: 100%;
     box-sizing: border-box;
