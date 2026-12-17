@@ -27,6 +27,7 @@
     height: auto;
   }
 }
+
 :root {
   --bg: #ffffff;
   --text: #111827;
@@ -63,7 +64,6 @@ nav {
   margin-bottom: 48px;
   border-bottom: 1px solid var(--border);
 }
-nav .logo { font-weight: 700; text-decoration: none; color: var(--text); }
 nav .menu { display: flex; gap: 20px; }
 nav .menu a { text-decoration: none; color: var(--muted); font-size: 0.95rem; }
 nav .menu a.active, nav .menu a:hover { color: var(--accent); font-weight: 600; }
