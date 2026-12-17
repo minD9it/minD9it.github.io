@@ -7,6 +7,28 @@
   <title>Minji Kang | Research</title>
   <link rel="stylesheet" href="style.css" />
   <style>
+    .filter-bar {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 28px;
+      flex-wrap: wrap;
+    }
+    .filter-btn {
+      background: var(--card);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 0.88rem;
+      cursor: pointer;
+    }
+    .filter-btn.active {
+      background: var(--accent);
+      color: #ffffff;
+      border-color: var(--accent);
+      font-weight: 600;
+    }
+    
     .grid2 { display: grid;  grid-template-columns: repeat(2, 1fr); gap: 16px; }
     .card ul { color: var(--muted); padding-left: 24px; margin: 0; }
     .card li { margin-bottom: 4px; }
@@ -27,8 +49,14 @@
     
   <h1>Research</h1>
   
-  <h3>Research Interests</h3>
-  <div class="grid2">
+  <div class="filter-bar">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="interests">Research Interests</button>
+    <button class="filter-btn" data-filter="expertise">Technical Experties</button>
+  </div>
+  
+  <h3>Research Interests</h3><br>
+  <div class="grid2" data-category="interests">
     <div class="card">
       <h3>Reliable and Robust AI</h3>
       <p>Developing intelligent systems that maintain reliable performance under challenging and uncertain real-world conditions</p>
@@ -61,8 +89,8 @@
   </div>
   <br>
 
-  <h3>Technical Expertise</h3>
-  <div class="grid2">
+  <h3>Technical Expertise</h3<br>>
+  <div class="grid2" data-category="expertise">
     <div class="card">
       <h3>AI & Research</h3>
       <ul>
@@ -106,5 +134,25 @@
   
 
   <footer>© 2026 Minji Kang</footer>
+
+  <script>
+    const buttons = document.querySelectorAll('.filter-btn');
+    const items = document.querySelectorAll('.project-item');
+
+    buttons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        buttons.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const filter = btn.dataset.filter;
+
+        items.forEach(item => {
+          item.style.display = (filter === 'all' || item.dataset.category === filter)
+            ? 'block'
+            : 'none';
+        });
+      });
+    });
+  </script>
+
 </body>
 </html>
