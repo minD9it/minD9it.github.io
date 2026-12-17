@@ -84,7 +84,19 @@
       font-size: 14px;
       color: #666;
     }
-    
+
+    .prj .prj-content {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.4s ease;
+    }
+    .prj[open] .prj-content {
+      grid-template-rows: 1fr;
+    }
+    /* .prj .prj-inner {
+      min-height: 0;
+      overflow: hidden;
+    } */
     .prj-content {
       padding: 12px 4px 4px;
       line-height: 1.7;
@@ -141,7 +153,7 @@
       <p class="project-summary">
         Visualization time-series equipment data using Streamlit to diagnose
       </p>
-      <details>
+      <details class="prj">
         <div class="prj-content">
           <h4>Project Overview</h4>
           <ul>
@@ -237,7 +249,7 @@
       <p class="project-summary">
         Predicting the remaining capacity of primary batteries with diverse characteristics of batteries
       </p>
-      <details>
+      <details class="prj">
         <div class="prj-content">
           <figure class="img-wrap">
             <img src="sources/img/battery.png" alt="battery project" style="width:100%">
@@ -295,7 +307,7 @@
       <p class="project-summary">
         Synchronizing GPS-Video by time frame to improve the accuracy of football match video analysis
       </p>
-      <details>
+      <details class="prj">
         <div class="prj-content">
           <figure class="img-wrap">
             <img src="sources/img/football.png" alt="football" style="width:50%">
@@ -363,7 +375,7 @@ Experimented with the Hungarian algorithm, using distance as the cost function</
       <p class="project-summary">
         A game for learning English words using voice recognition
       </p>
-      <details>
+      <details class="prj">
         <div class="prj-content">
           <h4>Planning</h4>
             <ul>
@@ -436,7 +448,7 @@ Experimented with the Hungarian algorithm, using distance as the cost function</
       <p class="project-summary">
         An app to recommend Netflix dramas through voice-recognition
       </p>
-      <details>
+      <details class="prj">
         <div class="prj-content">
           <figure class="img-wrap">
             <img src="sources/img/netflix recommendation demo.png" alt="netflix recommendation demo" style="width:30%">
