@@ -135,7 +135,7 @@ h2 { font-size: 1.15rem; margin: 36px 0 16px; }
     margin-bottom: 0;
     text-align: left;
   }
-
+.project-links { display: flex; gap: 16px; font-size: 0.9rem; font-weight: 500; }
 .tags { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 12px; }
 .tag {
   font-size: 0.78rem;
