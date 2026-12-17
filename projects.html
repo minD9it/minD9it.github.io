@@ -100,10 +100,10 @@
       list-style-type: disc;
     }
     .prj-content ul ul {
-      list-style-type: lower-alpha;
+      list-style-type: decimal;
     }
     .prj-content ul ul ul{
-      list-style-type: lower-roman;
+      list-style-type: lower-alpha;
     }
     .prj-content ul {
       padding-left: 22px;
@@ -158,7 +158,7 @@
       </p>
       <details>
         <div class="prj-content">
-          <h4>Project Description</h4>
+          <h4>Project Overview</h4>
           <ul>
             <li>Development of data-driven anomaly detection technology</li>
             <li>Development of anomaly detection technology that discovers insights based solely on data, without domain-specific knowledge</li>
@@ -171,7 +171,7 @@
               </ul>
             </li>
           </ul>
-          <h4>Project issue</h4>
+          <h4>Project Technical Challenges</h4>
             <ul>
               <li>
                 Preprocessing data to detect anomaly data
@@ -251,39 +251,32 @@
         Predicting the remaining capacity of primary batteries with diverse characteristics of batteries
       </p>
       <details>
-        <ol class="nested">
+        <div class="prj-content">
           <figure class="img-wrap">
             <img src="sources/img/battery.png" alt="battery project" style="width:100%">
             <figcaption>Battery remaining capacity prediction Top model</figcaption><br>
           </figure>
-          <li>
-            Project Description
-            <ol>
+          
+          <h4>Project Overview</h4>
+            <ul>
               <li>Development of Machine Learning-Based Remaining Capacity </li>
               <li>Prediction Technology for Primary Batteries</li>
               <li>Analysis of Primary Battery Data and Training of Data-Driven </li>
               <li>Remaining Capacity Prediction Models Lightweighting of Trained Models for Embedded Systems</li>
               <li>Accuracy Analysis of Remaining Capacity Prediction Technology
-                <!-- <ul>
-                  <li></li>
-                </ul> -->
               </li>
-            </ol>
-          </li>
+            </ul>
 
-          <li>
-            Project Result
-            <ol>
+          <h4>Key Outcome</h4>
+            <ul>
               <li>Analyzed the characteristics of batteries' data for predicting the remaining capacity</li>
               <li>Createe the remaining capacity prediction technology through training based on the data</li>
               <li>Lightweighting techniques apply for embedded systems and verification of operation</li>
               <li>Achieved a prediction accuracy of over 95%</li>
-            </ol>
-          </li>
-
-          <li>
-            Project Roles
-            <ol>
+            </ul>
+        
+            <h4>Project Roles</h4>
+            <ul>
               <li>Data analysis</li>
               <li>Model training and lightweighting</li>
               <li>Implementation in embedded systems</li>
@@ -294,15 +287,16 @@
                   <li>Languaged and tools used: Python, C, ARM-based IDE</li>
                 </ul>
               <li>Conducted discharge experiments comparing EDLC-coupled and uncoupled batteries</li>
-          </li>
-        </ol>
+            </ul>
+        </div>
       </details> 
       <br>
       <div class="tags">
         <span class="tag">Python</span>
         <span class="tag">Machine Leaerning</span>
+        <span class="tag">Scikit-learn</span>
         <span class="tag">Prediction</span>
-        <span class="tag">Battery</span>
+        <span class="tag">Primary Battery</span>
       </div>
     </article>
 
@@ -315,42 +309,49 @@
         Synchronizing GPS-Video by time frame to improve the accuracy of football match video analysis
       </p>
       <details>
-        <ol class="nested">
+        <div class="prj-content">
           <figure class="img-wrap">
             <img src="sources/img/football.png" alt="football" style="width:50%">
             <figcaption>Aligning GPS logs frame and Video frame</figcaption><br>
           </figure>
-          <li>
-            When soccer game footage and GPS data are available but analyzing the game is difficult due to various factors, this approach synchronizes the time axes of the two datasets to enable more accurate analysis
-          </li>
-          <li>
-            Read various object detection papers and reviewed the code
-            <ol>
-              <li>Development of data-driven anomaly detection technology</li>
-            </ol>
-          </li>
-          <li>
-            Conducted experiments using these three methods to determine which one performs best
-            <ol>
-              <li>Hungarian algorithm, frame vectorization, Gaussian kernel</li>
-            </ol>
-          </li>
+          <ul>
+            <li>
+              When soccer game footage and GPS data are available but analyzing the game is difficult due to various factors, this approach synchronizes the time axes of the two datasets to enable more accurate analysis
+            </li>
+          </ul>
+          <ul>
+            <li>
+              Read various object detection papers and reviewed the code
+              <ul>
+                <li>Development of data-driven anomaly detection technology</li>
+              </ul>
+            </li>
+          </ul>
+          <ul>
+            <li>
+              Conducted experiments using these three methods to determine which one performs best
+              <ul>
+                <li>Hungarian algorithm, frame vectorization, Gaussian kernel</li>
+              </ul>
+            </li>
+          </ul>
+        <ul>
           <li>
             Generate a transformation matrix M to align the coordinates of the stadium in the video with the GPS coordinates
-            <ol>
+            <ul>
               <li>Further research: find a method to automatically determine M through training</li>
-            </ol>
+            </ul>
           </li>
-          <li>
-            Experiments
-            <ol>
+        </ul>
+        
+          <h4>Experiments</h4>
+            <ul>
               <li>Calculate the Euclidean distance between video frames and GPS frames, and identify the matching frame with the shortest distance
 Experimented with the Hungarian algorithm, using distance as the cost function</li>
               <li>Divided the video frames and GPS frames into a grid, calculated the vectors of coordinates within each section, and identified the frame with the smallest vector as the matching frame</li>
               <li>Experimented using a Gaussian kernel to identify the frame with the smallest difference as the matching frame</li>
-            </ol>
-          </li>
-        </ol>
+            </ul>
+        </div>
       </details>
       <br>
       <div class="tags">
@@ -370,10 +371,9 @@ Experimented with the Hungarian algorithm, using distance as the cost function</
         A game for learning English words using voice recognition
       </p>
       <details>
-        <ol class="nested">
-          <li>
-            Planning
-            <ol>
+        <div class="prj-content">
+          <h4>Planning</h4>
+            <ul>
               <li>
                 Flowchart
                 <ul>
@@ -385,6 +385,8 @@ Experimented with the Hungarian algorithm, using distance as the cost function</
                 <figcaption>Wordcube Overall Flowchart</figcaption>
                 </figure>  
               </li>
+            </ul>
+            <ul>
               <li>
                 UI/UX Design
                 <ul>
@@ -404,19 +406,18 @@ Experimented with the Hungarian algorithm, using distance as the cost function</
                   <figcaption>Wordcube Dialogue Scenario</figcaption>
                 </figure>
               </li>
-            </ol>
-          </li>
-          <li>
-            Frontend
-            <ol>
+            </ul>
+          
+          <h4>Frontend</h4>
+            <ul>
               <li>Common screens were developed based on UI/UX planning and were broadly divided into sections displaying the user's level, hints, and coins; the main scree; and the settings panel</li>
               <li>To improve code efficiency, `document.getElementById();`, which was used in the early stages of development, was replaced with `document.querySelector();` to reduce execution delays</li>
               <li>Used `window.canvas.sendTextQuery(“”)` to allow users to enter an entity and proceed to the next screen</li>
               <li>When hints were used, they were implemented using modals and a timer created via a function</li>
               <li>Used `appendChild` and `removeChild` to accurately track the relationships between nodes in the HTML DOM</li>
-            </ol>
-          </li>
-        </ol>
+            </ul>
+          
+        </div>
       </details>
       <br>
       <div class="tags">
@@ -441,21 +442,20 @@ Experimented with the Hungarian algorithm, using distance as the cost function</
         An app to recommend Netflix dramas through voice-recognition
       </p>
       <details>
-        <ol class="nested">
+        <div class="prj-content">
           <figure class="img-wrap">
             <img src="sources/img/netflix recommendation demo.png" alt="netflix recommendation demo" style="width:30%">
             <figcaption>Netflix Drama Recommendation Demo</figcaption><br>
           </figure>
-          <li>
+           <ul>
             Created drama recommendation AoG using Action on Google and Dialogflow from Google platform
-            <ol>
               <li>Suggesting Netflix dramas</li>
               <li>ISSUE: Since the open API service was discontinued, I tried using an unofficial API, but it was unstable, so I sampled a few dramas to test it out</li>
-            </ol>
+            </ul>
           </li>
-          <li>
+          <ul>
             Planning and Building
-            <ol>
+            <ul>
               <figure class="img-wrap">
                 <img src="sources/img/netflix recommendation flowchart.png" alt="netflix drama recommendation flowchart" style="width:50%">
               </figure>
@@ -465,9 +465,9 @@ Experimented with the Hungarian algorithm, using distance as the cost function</
                   <li>Learned new things, such as Intent, Entity from Dialogflow</li>
                 </ul>
               </li>
-            </ol>
-          </li>
-        </ol>
+            </ul>
+          </ul>
+        </div>
       </details>
       <br>
       <div class="tags">
