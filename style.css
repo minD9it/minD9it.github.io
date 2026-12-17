@@ -1,5 +1,5 @@
 /* nav */
-@media (max-width: 768px) {
+@media (max-width: 600px) {
   nav {
     max-width: 100%;
     overflow-x: auto;
@@ -8,7 +8,7 @@
   }
 }
 /* body center alignment */
-@media (max-width: 768px) {
+@media (max-width: 600px) {
   body {
     margin: 0;
     width: 100%;
@@ -30,7 +30,7 @@
   }
 }
 /* index - featured reserach & projects*/
-@media (max-width: 768px) {
+@media (max-width: 600px) {
   .card2 {
     flex-direction: column;
     gap: 12px;
@@ -100,7 +100,6 @@ h1 { font-size: 1.9rem; margin-bottom: 12px; letter-spacing: -0.02em; }
 h2 { font-size: 1.15rem; margin: 36px 0 16px; }
 .subtitle { color: var(--muted); margin-bottom: 24px; }
 .grid { display: grid;  grid-template-columns: 1fr; gap: 16px; }
-@media (max-width: 600px) { .grid { grid-template-colums: 1fr; } }
 .card {
   background: var(--card);
   border: 1px solid var(--border);
