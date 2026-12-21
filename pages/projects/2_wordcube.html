@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Minji Kang | Project Details </title>
+  <link rel="stylesheet" href="/assets/css/style.css" />
+</head>
+<body>
+  <nav>
+    <div class="menu">
+      <a href="/">Home</a>
+      <a href="/pages/about.html">About me</a>
+      <a href="/pages/research.html">Research</a>
+      <a href="/pages/projects.html" class="active">Projects</a>
+      <a href="/pages/publications.html">Publications</a>
+      <a href="/pages/contact.html">Contact</a>
+    </div>
+  </nav>
+
+  <main>
+    <p class="subtitle"><a href="../projects.html">← Back to Projects</a></p>
+
+    <div class="exp-header">
+      <h1>Word Cube</h1>
+    </div>
+    <p class="subtitle">Software Engineer Intern O2O Inc.</p>
+    <p class="subtitle">Team project · <span class="exp-date">08.2020</span></p>
+
+    <div class="tags">
+      <span class="tag">Action on Google</span>
+      <span class="tag">Dialogflow</span>
+      <span class="tag">PostgreSQL</span>
+      <span class="tag">Java</span>
+      <span class="tag">JavaScript</span>
+    </div>
+
+    <div class="project-links">
+      <a href="https://youtu.be/VWWfK5P3xgo" target="_blank">Demo Video →</a>
+      <a href="https://github.com/minD9it/CrossWord_ActionOnGoogle.git" target="_blank">GitHub →</a>
+    </div>
+
+    <div class="grid">
+      <article class="card">
+        <h3>Planning</h3>
+        <div class="prj-content">
+          <ul>
+              <li>
+                Overall user flowchart
+                <ul>
+                  <li>Mapped the overall gameplay flow from the user's perspective</li>
+                  <li>Defined screen-specific interactions and navigation flows</li>
+                </ul>
+                <figure class="img-wrap">
+                  <img src="/assets/img/projects/wordcube flowchart.png" alt="wordcube overall flowchart" style="width:100%">
+                  <figcaption>Word cube overall flowchart</figcaption>
+                </figure>  
+              </li>
+            </ul>
+            <ul>
+              <li>
+                UI/UX design
+                <ul>
+                  <li>Designed a simple and intuitive interface optimized for landscape orientation</li>
+                  <li>Supported both touch-based and voice-based interactions to accommodate different input methods</li>
+                </ul>
+                <figure class="img-wrap">
+                  <img src="/assets/img/projects/wordcube initial ui.png" alt="wordcube initial ui" style="width:100%" class="center-img">
+                  <figcaption>Word cube initial UI design</figcaption>
+                </figure>
+              </li>
+              <li>
+                Dialogue scenario design
+                <ul>
+                  <li>Designed anticipated dialogue flows for user interactions, including the initial game launch and subsequent gameplay</li>
+                </ul>
+                <figure class="img-wrap">
+                  <img src="/assets/img/projects/wordcube dialogue.png" alt="wordcube dialogue scenario" style="width:70%">
+                  <figcaption>Word cube dialogue scenario</figcaption>
+                </figure>
+              </li>
+            </ul>
+        </div>
+      </article>
+
+      <article class="card">
+          <h3>Frontend Development</h3>
+          <div class="prj-content">
+            <ul>
+              <li>Common UI components
+                <ul>
+                  <li>Implemented shared UI components based on the UI/UX design, including user level, hints, coins, the main game screen, and settings panel</li>
+                </ul>
+              </li>
+              <li>DOM manipulation and performance optimization
+                <ul>
+                  <li>Refined DOM element selection by replacing ``document.getElementById()`` with ``document.querySelector()`` during development</li>
+                  <li>Managed dynamic HTML elements using ``appendChild()`` and ``removeChild()`` to maintain the DOM structure</li>
+                </ul>
+              </li>
+              <li>Voice interaction integration
+                <ul>
+                  <li>Integrated ``window.canvas.sendTextQuery("")`` to enable users to submit entities through voice interactions and navigate to subsequent screens</li>
+                </ul>
+              </li>
+              <li>Hint and timer functionally
+                <ul>
+                  <li>Implemented hint functionality using modal dialogs</li>
+                  <li>Created timer functions to manage time-limited hint interactions</li>
+                </ul>
+              </li>
+            </ul>
+        </div>
+      </article>
+    </div>
+    
+  </main>
+
+  <footer>© 2026 Minji Kang</footer>
+</body>
+</html>
