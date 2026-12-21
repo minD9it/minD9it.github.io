@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Minji Kang | Project Details </title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <nav>
+    <div class="menu">
+      <a href="../index.html">Home</a>
+      <a href="../about.html">About me</a>
+      <a href="../research.html">Research</a>
+      <a href="../projects.html" class="active">Projects</a>
+      <a href="../publications.html">Publications</a>
+      <a href="../contact.html">Contact</a>
+    </div>
+  </nav>
+
+  <main>
+    <p class="subtitle"><a href="../projects.html">← Back to Projects</a></p>
+
+    <div class="exp-header">
+      <h1>Development of a Digital Platform for Remote Monitoring, Diagnostics, and Safety Management of Time-Series Industrial Equipment</h1>
+    </div>
+    <p class="subtitle">Korea Electronics Technology Institute (KETI) · Team project · <span class="exp-date">01.2024 - 08.2025</span></p>
+
+    <div class="tags">
+      <span class="tag">Anomaly detection</span>
+      <span class="tag">Time-series</span>
+      <span class="tag">Data-driven</span>
+      <span class="tag">Streamlit</span>
+      <span class="tag">TimeVAE</span>
+      <span class="tag">LSTM-VAE</span>
+    </div>
+
+    <div class="project-links">
+      <a href="#" target="_blank" rel="noopener">GitHub</a>
+      <a href="#" target="_blank" rel="noopener">Demo</a>
+      <a href="#" target="_blank" rel="noopener">Report</a>
+    </div>
+
+    <div class="grid">
+      <article class="card">
+        <h3>Overview</h3>
+        <p>
+          Produced a data-driven anomaly detection system to identify anomalous patterns in industrial
+          equipment operations. Visualized time-series equipment data using Streamlit to support
+          operational monitoring, anomaly diagnosis, and analysis.
+        </p>
+        <ul>
+          <li>Role: ML &amp; Dashboard Pipeline</li>
+          <li>Scope: Preprocessing, reconstruction/generative baselines, interactive inspection UI</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h3>Architecture</h3>
+        <figure class="img-wrap">
+          <img src="../assets/keti-architecture.png" alt="System architecture diagram" />
+          <figcaption>Figure 1. Data ingestion, TimeVAE/LSTM-VAE modeling, and Streamlit monitoring flow.</figcaption>
+        </figure>
+      </article>
+
+      <article class="card">
+        <h3>Key Contributions &amp; Notes</h3>
+        <div class="prj-content">
+          <h4>Modeling &amp; Pipeline</h4>
+          <ul>
+            <li>Windowed multivariate sensor streams and handled noisy intervals.</li>
+            <li>Compared TimeVAE and LSTM-VAE reconstruction baselines.</li>
+          </ul>
+          <h4>Dashboard &amp; Evaluation</h4>
+          <ol class="project-ordered">
+            <li>Separate operating regimes before setting reconstruction thresholds.</li>
+            <li>Track sustained drift separately from short alert bursts.</li>
+          </ol>
+        </div>
+      </article>
+    </div>
+
+    <div class="exp-header">
+      <a href="../projects.html">← All Projects</a>
+      <a href="next-project.html">Next Project →</a>
+    </div>
+  </main>
+
+  <footer>© 2026 Minji Kang</footer>
+</body>
+</html>
