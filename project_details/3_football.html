@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Minji Kang | Project Details </title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <nav>
+    <div class="menu">
+      <a href="../index.html">Home</a>
+      <a href="../about.html">About me</a>
+      <a href="../research.html">Research</a>
+      <a href="../projects.html" class="active">Projects</a>
+      <a href="../publications.html">Publications</a>
+      <a href="../contact.html">Contact</a>
+    </div>
+  </nav>
+
+  <main>
+    <p class="subtitle"><a href="../projects.html">← Back to Projects</a></p>
+
+    <div class="exp-header">
+      <h1>Time–Space Synchronization of GPS and Video for Football Game Analysis</h1>
+    </div>
+    <p class="subtitle">Undergraduate Research</p>
+    <p class="subtitle">Team project · <span class="exp-date">09.2020 - 02.2021</span></p>
+
+    <div class="tags">
+      <span class="tag">Object Detection</span>
+      <span class="tag">Sensor Fusion</span>
+      <span class="tag">Multimodal</span>
+      <span class="tag">YOLOv5+DeepSORT</span>
+    </div>
+
+    <div class="project-links">
+      <a href="https://mind9it.github.io/publications.html#football">Publication →</a>
+    </div>
+
+    <div class="grid">
+      <article class="card">
+        <figure class="img-wrap">
+            <img src="sources/img/football.png" alt="football" style="width:50%">
+            <figcaption>GPS logs frame and video frame alignment</figcaption>
+          </figure>
+        <h3>Problem Background and Motivation</h3>
+        <div class="prj-content">
+          <ul>
+            <li>
+              Addressed the challenge of analyzing soccer matches by synchronizing video footage with GPS tracking data, enabling more accurate and comprehensive game analysis
+            </li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="card">
+          <h3>Preparation</h3>
+          <div class="prj-content">
+            <ul>
+            <li>
+              Reviewed research papers and implementation code related to object detection and multi-object tracking
+              <ul>
+                <li>Explored R-CNN, Detectron2, YOLOv5, and DeepSORT</li>
+                <li>Investigated the integration of YOLOv5 and DeepSORT for player detection and tracking</li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="card">
+        <h3>Overview</h3>
+        <div class="prj-content">
+            <ul>
+            <li>
+              Evaluated and suggested three approaches for matching video frames with GPS tracking data:
+              <ul>
+                <li>Hungarian algorithm</li> 
+                <li>Frame vectorization</li>
+                <li>Quartic kernel density estimation (KDE)</li>
+              </ul>
+            </li>
+          </ul>
+        <ul>
+          <li>
+            Generated a transformation matrix (M) to align stadium coordinates in video frames with GPS coordinates
+            <ul>
+              <li>Identified automatic estimation of the transformation matrix through model training as a direction for future research</li>
+            </ul>
+          </li>
+        </ul>
+        </div>
+      </article>
+
+      <article class="card">
+        <h3>Experiments</h3>
+        <div class="prj-content">
+          <ul>
+              <li>Hungarian algorithm-based matching
+                <ul>
+                  <li>Calculated Euclidean distances between player positions in video frames and GPS tracking data</li>
+                  <li>Used the distances as a cost function in the Hungarian algorithm to identify optimal frame correspondences</li>
+                </ul>
+              </li>
+              <li>Frame vectorization-based matching
+                <ul>
+                  <li>Divided video frames and GPS tracking data into grid-based regions</li>
+                  <li>Represented player positions within each region as vectors and identified corresponding frames based on vector similarity</li>
+                </ul>
+              </li>
+              <li>Quartic KDE-based matching
+                <ul>
+                  <li>Applied quartic kernel density estimation to generate heatmaps representing the spatial distributions of player positions</li>
+                  <li>Compared the generated heatmaps to identify the most closely matched frames between video footage and GPS tracking data</li>
+                </ul>
+              </li>
+            </ul>
+        </div>
+      </article>
+    </div>
+    
+  </main>
+
+  <footer>© 2026 Minji Kang</footer>
+</body>
+</html>
