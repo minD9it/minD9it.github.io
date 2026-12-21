@@ -69,16 +69,6 @@
       font-size: 0.93rem;
     }
     
-    .img-wrap {
-      text-align: center; 
-      margin: 0;          
-    }
-    .img-wrap figcaption {
-      margin-top: 8px;  
-      font-size: 14px;
-      color: #666;
-    }
-    
     .prj-content {
       padding: 12px 4px 4px;
       line-height: 1.7;
@@ -135,89 +125,6 @@
         Produced a data-driven anomaly detection system to identify anomalous patterns in industrial equipment operations.
         Visualized time-series equipment data using Streamlit to support operational monitoring, anomaly diagnois, and analysis.
       </p>
-      <details class="prj">
-        <summary>Details</summary>
-        <div class="prj-content">
-          <h4>Overview</h4>
-          <ul>
-            <li>Developed data-driven anomaly detection techniques</li>
-            <li>Designed methods to discover meaningful patterns and insights from data without relying on domain-specific knowledge</li>
-            <li>Established an approach to anomaly detection using operational data alone, without requiring prior knowledge of internal facility structures or environmental conditions</li>
-            <li>
-              Built a platform for validating feature analysis results and visualizing safety data through regression, clustering, and classification
-              <ul>
-                <li>Implemented API servers and clients for data visualization within the MLOps pipeline and Streamlit</li>
-                <li>Integrated the platform with the remote monitoring system for facility safety management</li>
-              </ul>
-            </li>
-          </ul>
-          <figure class="img-wrap">
-            <img src="sources/img/anomaly detection.png" alt="anomaly detection" style="width:90%">
-          </figure>
-          
-          <h4>Technical Challenges</h4>
-            <ul>
-              <li>
-                Data preprocessing data for anomaly detection
-                <ul>
-                  <li>Analyzed data distributions and performed clustering to identify underlying patterns</li>
-                  <li>Identified data points that did not belong to any cluster as outliers</li>
-                  <li>Evaluated different clustering algorithms to minimize model complexity while maintaining detection performance</li>
-                </ul>
-              </li>
-              <li>
-                Limited time-series data for model training
-                <ul>
-                  <li>Worked with only three 24-hour datasets sampled at one-second intervals</li>
-                </ul>
-              </li>
-              <li>
-                Time-series data augmentation
-                <ul>
-                  <li>Applied data augmentation techniques to generate synthetic time-series data for training anomaly detection models</li>
-                  <li>Utilized TimeGAN, TimeVAE (PyTorch)</li>
-                </ul>
-              </li>
-              <li>
-                Kubeflow-Based MLOps Environment Setup
-                <ul>
-                  <li>Encountered deployment failures during the application of Kubeflow manifests, preventing pods from launching</li>
-                  <li>Investigated internal deployment errors and identified library version incompatibilities as the underlying cause</li>
-                </ul>
-              </li>
-            </ul>
-        
-            <h4>Building MLOps Pipeline</h4>
-            <ul>
-              <li>
-                Model pipeline design and implementation
-                <ul>
-                  <li>Integrated the pipeline with the real-time data ingestion platform</li>
-                  <li>Designed and implemented an end-to-end workflow: "Data load - Preprocessing - Training - Model Storage - Prediction"</li>
-                  <figure class="img-wrap">
-                    <img src="sources/img/MLOps architecture.png" alt="anomaly detection" style="width:100%">
-                  </figure>
-                </ul>
-              </li>
-              <li>
-                Real-time safety data visualization
-                <ul>
-                  <li>Implemented real-time visualization of equipment safety data, with dashboard graphs refreshed every 30 seconds</li>
-                </ul>
-              </li>
-              <li>
-                Automated model updates and performance optimization
-                <ul>
-                  <li>Addressed model performance degradation over time</li>
-                  <li>Configured periodic model updates at customizable intervals (every 1–2 hours)</li>
-                  <li>Improved model performance by retraining with continuously accumulated real-time data</li>
-                </ul>
-              </li>
-            </ul>
-          </li>
-        </div>
-      </details> 
-      <br>
       <div class="tags">
         <span class="tag">Anomaly detection</span>
         <span class="tag">Time-series</span>
@@ -316,7 +223,10 @@
         <span class="tag">Scikit-learn</span>
         <span class="tag">Random Forest</span>
       </div>
-            <div class="project-links">
+      <div class="project-links">
+        <a href="project_details/5_safety.html">View details →</a>
+      </div>
+      <div>
         <a href="https://mind9it.github.io/publications.html#battery">Publications →</a>
       </div>
     </article>
