@@ -106,11 +106,46 @@ h2 { font-size: 1.15rem; margin: 36px 0 16px; }
   border: 1px solid var(--border);
   color: var(--muted);
 }
-a { color: var(--accent); text-decoration: none; }
-a:hover { text-decoration: underline; }
+
 .exp-item { margin-bottom: 20px; }
 .exp-header { display: flex; justify-content: space-between; font-weight: 600; }
 .exp-date { color: var(--muted); font-weight: 400; font-size: 0.9rem; }
+
+.meta-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+.meta-bar .tags { margin-bottom: 0; }
+.link-group { display: flex; gap: 8px; }
+.link-btn {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--text);
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 5px 12px;
+  text-decoration: none;
+  transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease;
+}
+.link-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  text-decoration: none;
+}
+.link-btn.primary {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+.link-btn.primary:hover { opacity: 0.9; color: #fff; }
+
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
 footer { color: var(--muted); font-size: 0.85rem; margin-top: 64px; text-align: center; }
 
 @media (prefers-color-scheme: dark) {
