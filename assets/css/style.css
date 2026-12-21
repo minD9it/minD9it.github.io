@@ -44,7 +44,12 @@ h2 { font-size: 1.15rem; margin: 36px 0 16px; }
 .card p { color: var(--muted); font-size: 0.92rem; margin-bottom: 12px; }
 .card ul { color: var(--muted); padding-left: 24px; margin: 0; }
 .card li { margin-bottom: 4px; }
-.prj-content { color: var(--text); }
+.card .prj-content,
+.card .prj-content p,
+.card .prj-content ul,
+.card .prj-content li {
+  color: var(--text);
+}
 
 .img-wrap { text-align: center; margin: 0; }
 .img-wrap figcaption { margin-top: 8px; font-size: 14px; color: #666; }
