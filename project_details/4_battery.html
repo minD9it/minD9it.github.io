@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Minji Kang | Project Details </title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <nav>
+    <div class="menu">
+      <a href="../index.html">Home</a>
+      <a href="../about.html">About me</a>
+      <a href="../research.html">Research</a>
+      <a href="../projects.html" class="active">Projects</a>
+      <a href="../publications.html">Publications</a>
+      <a href="../contact.html">Contact</a>
+    </div>
+  </nav>
+
+  <main>
+    <p class="subtitle"><a href="../projects.html">← Back to Projects</a></p>
+
+    <div class="exp-header">
+      <h1>Remaining Capacity Estimation Prediction of Primary Lithium Thionyl Chloride Batteries for Industrial IoT Devices</h1>
+    </div>
+    <p class="subtitle">Korea Electronics Technology Institute (KETI)</p>
+    <p class="subtitle">Team project · <span class="exp-date">08.2021 - 12.2023</span></p>
+
+    <div class="tags">
+      <span class="tag">Prediction</span>
+      <span class="tag">Primary Battery</span>
+      <span class="tag">Machine Leaerning</span>
+      <span class="tag">Scikit-learn</span>
+      <span class="tag">Random Forest</span>
+    </div>
+    <div class="project-links">
+      <a href="https://mind9it.github.io/publications.html#battery">Publications →</a>
+    </div>
+
+    <div class="grid">
+      <article class="card">
+        <h3>Overview</h3>
+        <div class="prj-content">
+          <figure class="img-wrap">
+            <img src="sources/img/battery.png" alt="battery project" style="width:100%">
+            <figcaption>Top model for remaining capacity prediction</figcaption>
+          </figure>
+          <ul>
+              <li>Development of machine learning-based remaining capacity prediction methods for primary batteries</li>
+              <li>Analyzed battery discharge characteristics under varying operating conditions, including current, temperature, and communication patterns</li>
+              <li>Extracted voltage-related features, including the first voltage drop point and voltage recovery time, to improve remaining capacity estimation</li>
+              <li>Developed data-driven prediction models and applied model lightweighting techniques for embedded system deployment</li>
+              <li>Evaluated prediction performance and verified model operation on embedded devices</li>
+            </ul>
+        </div>
+      </article>
+
+      <article class="card">
+          <h3>Key Outcomes</h3>
+          <div class="prj-content">
+            <ul>
+              <li>Battery characteristics analysis
+                <ul>
+                  <li>Identified the first voltage drop point (approximately 70–90% of remaining capacity) through voltage slope analysis</li>
+                  <li>Extracted voltage recovery time from voltage responses during and after communication</li>
+                  <li>Analyzed the effects of temperature and device operating patterns on battery discharge characteristics</li>
+                </ul>
+                <figure class="img-wrap">
+                  <img src="sources/img/voltage recovery.png" alt="voltage recovery" style="width:100%">
+                </figure>
+              </li>
+              <li>Remaining capacity prediction
+                <ul>
+                  <li>Developed a data-driven remaining capacity prediction model using battery voltage, current consumption, operating time, communication frequency, and temperature</li>
+                  <li>Incorporated temperature-dependent lookup tables and voltage-based feedback to calibrate capacity estimates</li>
+                </ul>
+                <figure class="img-wrap">
+                  <span><img src="sources/img/patterns capacity.png" alt="patterns capacity" style="width:100%"></span>
+                </figure>
+              </li>
+              <li>Embedded system implementation
+                <ul>
+                  <li>Applied model lightweighting techniques for embedded system deployment</li>
+                  <li>Verified model operation in an embedded environment</li>
+                </ul>
+              </li>
+              <li>Achieved over 95% prediction accuracy</li>
+            </ul>
+        </div>
+      </article>
+
+      <article class="card">
+        <h3>My Contributions</h3>
+        <div class="prj-content">
+          <ul>
+              <li>Battery data analysis
+                <ul>
+                  <li>Analyzed voltage, current, temperature, and state-of-charge (SoC) data collected under approximately 30 experimental conditions</li>
+                  <li>Investigated the effects of varying operating conditions, including temperature and current profiles, on battery discharge characteristics</li>
+                  <li>Identified relevant data patterns and features for remaining capacity prediction</li>
+                </ul>
+              </li>
+              <li>Model training and lightweighting</li>
+              <li>Embedded system implementation</li>
+              <li>
+                 Remaining capacity prediction algorithm development
+                <ul>
+                  <li>Development of firmware for deploying and optimizing a Python-based Random Forest prediction model</li>
+                  <li>Languages and tools: Python, C, and ARM-based IDE</li>
+                </ul>
+              <li>Comparative discharge experiments using EDLC-coupled and non-EDLC-coupled batteries</li>
+            </ul>
+        </div>
+      </article>
+    </div>
+    
+  </main>
+
+  <footer>© 2026 Minji Kang</footer>
+</body>
+</html>
