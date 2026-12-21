@@ -87,6 +87,13 @@ h2 { font-size: 1.15rem; margin: 36px 0 16px; }
     text-align: left;
   }
 .project-links { display: flex; gap: 16px; font-size: 0.9rem; font-weight: 500; }
+.project-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  transition: transform 0.15s ease;
+}
+.project-links a:hover { text-decoration: none; transform: translateX(3px); }
 .tags { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 12px; }
 .tag {
   font-size: 0.78rem;
