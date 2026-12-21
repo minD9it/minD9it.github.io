@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Minji Kang | Projects</title>
-  <link rel="stylesheet" href="../assets/css/style.css" />
+  <link rel="stylesheet" href="/assets/css/style.css" />
   <style>
     .filter-bar {
       display: flex;
@@ -147,75 +147,6 @@
         Developed a predictive model for estimating the remaining capacity of primary lithium batteries with varying characteristics.
         Evaluated battery performance under diverse operating conditions, including temperature, current profiles, and communication environments.
       </p>
-      <details class="prj">
-        <summary>Details</summary>
-        <div class="prj-content">
-          <figure class="img-wrap">
-            <img src="sources/img/battery.png" alt="battery project" style="width:100%">
-            <figcaption>Top model for remaining capacity prediction</figcaption>
-          </figure>
-          
-          <h4>Overview</h4>
-            <ul>
-              <li>Development of machine learning-based remaining capacity prediction methods for primary batteries</li>
-              <li>Analyzed battery discharge characteristics under varying operating conditions, including current, temperature, and communication patterns</li>
-              <li>Extracted voltage-related features, including the first voltage drop point and voltage recovery time, to improve remaining capacity estimation</li>
-              <li>Developed data-driven prediction models and applied model lightweighting techniques for embedded system deployment</li>
-              <li>Evaluated prediction performance and verified model operation on embedded devices</li>
-            </ul>
-
-          <h4>Key Outcomes</h4>
-            <ul>
-              <li>Battery characteristics analysis
-                <ul>
-                  <li>Identified the first voltage drop point (approximately 70–90% of remaining capacity) through voltage slope analysis</li>
-                  <li>Extracted voltage recovery time from voltage responses during and after communication</li>
-                  <li>Analyzed the effects of temperature and device operating patterns on battery discharge characteristics</li>
-                </ul>
-                <figure class="img-wrap">
-                  <img src="sources/img/voltage recovery.png" alt="voltage recovery" style="width:100%">
-                </figure>
-              </li>
-              <li>Remaining capacity prediction
-                <ul>
-                  <li>Developed a data-driven remaining capacity prediction model using battery voltage, current consumption, operating time, communication frequency, and temperature</li>
-                  <li>Incorporated temperature-dependent lookup tables and voltage-based feedback to calibrate capacity estimates</li>
-                </ul>
-                <figure class="img-wrap">
-                  <span><img src="sources/img/patterns capacity.png" alt="patterns capacity" style="width:100%"></span>
-                </figure>
-              </li>
-              <li>Embedded system implementation
-                <ul>
-                  <li>Applied model lightweighting techniques for embedded system deployment</li>
-                  <li>Verified model operation in an embedded environment</li>
-                </ul>
-              </li>
-              <li>Achieved over 95% prediction accuracy</li>
-            </ul>
-        
-            <h4>My Contributions</h4>
-            <ul>
-              <li>Battery data analysis
-                <ul>
-                  <li>Analyzed voltage, current, temperature, and state-of-charge (SoC) data collected under approximately 30 experimental conditions</li>
-                  <li>Investigated the effects of varying operating conditions, including temperature and current profiles, on battery discharge characteristics</li>
-                  <li>Identified relevant data patterns and features for remaining capacity prediction</li>
-                </ul>
-              </li>
-              <li>Model training and lightweighting</li>
-              <li>Embedded system implementation</li>
-              <li>
-                 Remaining capacity prediction algorithm development
-                <ul>
-                  <li>Development of firmware for deploying and optimizing a Python-based Random Forest prediction model</li>
-                  <li>Languages and tools: Python, C, and ARM-based IDE</li>
-                </ul>
-              <li>Comparative discharge experiments using EDLC-coupled and non-EDLC-coupled batteries</li>
-            </ul>
-        </div>
-      </details> 
-      <br>
       <div class="tags">
         <span class="tag">Prediction</span>
         <span class="tag">Primary Battery</span>
@@ -238,76 +169,6 @@
         Proposed a player tracking system by integrating GPS tracking data with video-based object detection.  
         Synchronized player positions across GPS and video data to analyze movement patterns and improve tracking accuracy.
       </p>
-      <details class="prj">
-        <summary>Details</summary>
-        <div class="prj-content">
-          <figure class="img-wrap">
-            <img src="sources/img/football.png" alt="football" style="width:50%">
-            <figcaption>GPS logs frame and video frame alignment</figcaption>
-          </figure>
-
-          <h4>Problem Background and Motivation</h4>
-          <ul>
-            <li>
-              Addressed the challenge of analyzing soccer matches by synchronizing video footage with GPS tracking data, enabling more accurate and comprehensive game analysis
-            </li>
-          </ul>
-
-          <h4>Preparation</h4>
-          <ul>
-            <li>
-              Reviewed research papers and implementation code related to object detection and multi-object tracking
-              <ul>
-                <li>Explored R-CNN, Detectron2, YOLOv5, and DeepSORT</li>
-                <li>Investigated the integration of YOLOv5 and DeepSORT for player detection and tracking</li>
-              </ul>
-            </li>
-          </ul>
-
-          <h4>Overview</h4>
-          <ul>
-            <li>
-              Evaluated and suggested three approaches for matching video frames with GPS tracking data:
-              <ul>
-                <li>Hungarian algorithm</li> 
-                <li>Frame vectorization</li>
-                <li>Quartic kernel density estimation (KDE)</li>
-              </ul>
-            </li>
-          </ul>
-        <ul>
-          <li>
-            Generated a transformation matrix (M) to align stadium coordinates in video frames with GPS coordinates
-            <ul>
-              <li>Identified automatic estimation of the transformation matrix through model training as a direction for future research</li>
-            </ul>
-          </li>
-        </ul>
-        
-          <h4>Experiments</h4>
-            <ul>
-              <li>Hungarian algorithm-based matching
-                <ul>
-                  <li>Calculated Euclidean distances between player positions in video frames and GPS tracking data</li>
-                  <li>Used the distances as a cost function in the Hungarian algorithm to identify optimal frame correspondences</li>
-                </ul>
-              </li>
-              <li>Frame vectorization-based matching
-                <ul>
-                  <li>Divided video frames and GPS tracking data into grid-based regions</li>
-                  <li>Represented player positions within each region as vectors and identified corresponding frames based on vector similarity</li>
-                </ul>
-              </li>
-              <li>Quartic KDE-based matching
-                <ul>
-                  <li>Applied quartic kernel density estimation to generate heatmaps representing the spatial distributions of player positions</li>
-                  <li>Compared the generated heatmaps to identify the most closely matched frames between video footage and GPS tracking data</li>
-                </ul>
-              </li>
-            </ul>
-        </div>
-      </details>
-      <br>
       <div class="tags">
         <span class="tag">Object Detection</span>
         <span class="tag">Sensor Fusion</span>
@@ -329,76 +190,6 @@
         Designed and implemented an English vocabularly learning game using voice recognition to enable interactive, voice-based gameplay.
         Contributed to UI/UX design, frontend and backend development, game logic, and database integration.
       </p>
-      <details class="prj">
-        <summary>Details</summary>
-        <div class="prj-content">
-          <h4>Planning</h4>
-            <ul>
-              <li>
-                Overall user flowchart
-                <ul>
-                  <li>Mapped the overall gameplay flow from the user's perspective</li>
-                  <li>Defined screen-specific interactions and navigation flows</li>
-                </ul>
-                <figure class="img-wrap">
-                  <img src="sources/img/wordcube flowchart.png" alt="wordcube overall flowchart" style="width:100%">
-                  <figcaption>Word cube overall flowchart</figcaption>
-                </figure>  
-              </li>
-            </ul>
-            <ul>
-              <li>
-                UI/UX design
-                <ul>
-                  <li>Designed a simple and intuitive interface optimized for landscape orientation</li>
-                  <li>Supported both touch-based and voice-based interactions to accommodate different input methods</li>
-                </ul>
-                <figure class="img-wrap">
-                  <img src="sources/img/wordcube initial ui.png" alt="wordcube initial ui" style="width:100%" class="center-img">
-                  <figcaption>Word cube initial UI design</figcaption>
-                </figure>
-              </li>
-              <li>
-                Dialogue scenario design
-                <ul>
-                  <li>Designed anticipated dialogue flows for user interactions, including the initial game launch and subsequent gameplay</li>
-                </ul>
-                <figure class="img-wrap">
-                  <img src="sources/img/wordcube dialogue.png" alt="wordcube dialogue scenario" style="width:70%">
-                  <figcaption>Word cube dialogue scenario</figcaption>
-                </figure>
-              </li>
-            </ul>
-          
-          <h4>Frontend Development</h4>
-            <ul>
-              <li>Common UI components
-                <ul>
-                  <li>Implemented shared UI components based on the UI/UX design, including user level, hints, coins, the main game screen, and settings panel</li>
-                </ul>
-              </li>
-              <li>DOM manipulation and performance optimization
-                <ul>
-                  <li>Refined DOM element selection by replacing ``document.getElementById()`` with ``document.querySelector()`` during development</li>
-                  <li>Managed dynamic HTML elements using ``appendChild()`` and ``removeChild()`` to maintain the DOM structure</li>
-                </ul>
-              </li>
-              <li>Voice interaction integration
-                <ul>
-                  <li>Integrated ``window.canvas.sendTextQuery("")`` to enable users to submit entities through voice interactions and navigate to subsequent screens</li>
-                </ul>
-              </li>
-              <li>Hint and timer functionally
-                <ul>
-                  <li>Implemented hint functionality using modal dialogs</li>
-                  <li>Created timer functions to manage time-limited hint interactions</li>
-                </ul>
-              </li>
-            </ul>
-          
-        </div>
-      </details>
-      <br>
       <div class="tags">
         <span class="tag">Action on Google</span>
         <span class="tag">Dialogflow</span>
@@ -407,6 +198,7 @@
         <span class="tag">JavaScript</span>
       </div>
       <div class="project-links">
+        <a href="projects/4_wordcube.html">View details →</a>
         <a href="https://youtu.be/VWWfK5P3xgo" target="_blank">Demo Video →</a>
         <a href="https://github.com/minD9it/CrossWord_ActionOnGoogle.git" target="_blank">GitHub →</a>
       </div>
@@ -421,43 +213,6 @@
         Conducted a voice-based Netflix drama recommendation app using Acions on Google and Dialogflow.
         Implemented voice interactions to help users discover and receive recommendations for Netflix dramas.
       </p>
-      <details class="prj">
-        <summary>Details</summary>
-        <div class="prj-content">
-          <figure class="img-wrap">
-            <img src="sources/img/netflix recommendation demo.png" alt="netflix recommendation demo" style="width:30%">
-            <figcaption>Netflix drama recommendation demo</figcaption>
-          </figure>
-
-          <h4>Overview</h4>
-           <ul>
-            <li>Developed a voice-based drama recommendation app using Actions on Google and Dialogflow</li>
-            <li>Enabled users to discover Netflix dramas through voice interactions</li>
-           </ul>
-
-          <h4>Technical Challenges</h4>
-          <ul>
-            <li>The official Netflix API was no longer available, so I explored an unofficial API as an alternative</li>
-            <li>However, due to its instability, I used a limited selection of dramas to test the recommendation functionality</li>
-          </ul>
-
-          <h4>Planning and Implementation</h4>
-          <ul>
-            <li>
-              Intent processing with Dialogflow and Java
-              <ul>
-                <li>Implemented user intent processing using Dialogflow and Java</li>
-                <li>Learned to define and manage key Dialogflow components, including intents and entities</li>
-              </ul>
-            </li>
-            <figure class="img-wrap">
-              <img src="sources/img/netflix recommendation flowchart.png" alt="netflix drama recommendation flowchart" style="width:50%">
-              <figcaption>Netflix drama recommendation overall flowchart</figcaption>
-            </figure>
-          </ul>
-        </div>
-      </details>
-      <br>
       <div class="tags">
         <span class="tag">Action on Google</span>
         <span class="tag">Dialogflow</span>
@@ -465,6 +220,7 @@
         <span class="tag">JavaScript</span>
       </div>
       <div class="project-links">
+        <a href="projects/1_netflix_recommendatioin.html">View details →</a>
         <a href="https://github.com/minD9it/internship_noApi" target="_blank">GitHub →</a>
       </div>
     </article>
