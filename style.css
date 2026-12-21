@@ -62,7 +62,7 @@ h2 { font-size: 1.15rem; margin: 36px 0 16px; }
     width: 100%;
     aspect-ratio: 16 / 9;
     height: auto;
-    felx-shrink: 0;
+    flex-shrink: 0;
     object-fit: cover;   
     border-radius: 8px;
     border: 1px solid var(--border);
