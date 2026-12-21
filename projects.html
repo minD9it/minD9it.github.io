@@ -102,6 +102,17 @@
     .prj-content li {
       margin-bottom: 5px;
     }
+
+    .project-links a {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      transition: transform 0.15s ease;
+    }
+    .project-links a:hover {
+      text-decoration: none;
+      transform: translateX(3px);
+    }
   </style>
 </head>
 <body>
@@ -134,7 +145,6 @@
       <p class="project-summary">
         Produced a data-driven anomaly detection system to identify anomalous patterns in industrial equipment operations.
         Visualized time-series equipment data using Streamlit to support operational monitoring, anomaly diagnois, and analysis.
-        <a href="project_details/5_safety.html">link</a>
       </p>
       <details class="prj">
         <summary>Details</summary>
@@ -226,6 +236,9 @@
         <span class="tag">Streamlit</span>
         <span class="tag">TimeVAE</span>
         <span class="tag">LSTM-VAE</span>
+      </div>
+      <div class="project-links">
+        <a href="projects/keti-platform.html">View details →</a>
       </div>
     </article>
 
